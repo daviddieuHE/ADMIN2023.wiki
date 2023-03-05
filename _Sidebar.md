@@ -7,7 +7,6 @@
 
 # Analyses
 * [[Cloud]]
-* [[Services DNS]]
 * [[Web]]
 * [[Mail]]
 
