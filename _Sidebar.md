@@ -1,7 +1,7 @@
 # Home
 * [[Home]]
 
-# Schéma réseau
+# Schémas réseaux
 * [[Haut niveau]]
 * [[Services]]
 
