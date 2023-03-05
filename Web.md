@@ -14,3 +14,5 @@ Positionnement et communication serveurs web / DB, utilisation éventuelle de pr
 ### Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture
 Description de l'ensemble et identification des éléments importants de la configuration.  
+
+## Sources
