@@ -9,8 +9,8 @@
 ## Répartition des tâches
 
 ### Analyses 
-#### Analyse Cloud - CYBERS Thomas
-#### Alanyse Web - DIEU David
+**Analyse Cloud** - CYBERS Thomas
+**Analyse Web** - DIEU David
 
 
 
