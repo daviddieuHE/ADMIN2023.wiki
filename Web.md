@@ -12,9 +12,12 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 2. Identification des besoins techniques découlant de l'étape précédente
 
-Etant donné que les langages utilisés par les 3 sites ainsi que celui de la DB sont imposé par le cahier des charges, il ne reste donc plus qu'à identifier quel type de serveur web utiliser afin d'héberger les fonctionnalités susmentionnées.
-Le serveur web devra donc être capable de supporter PHP qui est un langage imposé pour les sites b2b et intranet.
-A noter également que les 3 sites internet n'auront pas un énorme trafic, en effet l'entreprise ne vend qu'en B2B.
+Etant donné que les langages utilisés par les 3 sites ainsi que celui de la DB sont imposé par le cahier des charges, il ne reste donc plus qu'à identifier quel type de serveur web utiliser afin d'héberger les fonctionnalités susmentionnées.  
+
+Le serveur web devra donc être capable de supporter PHP qui est un langage imposé pour les sites b2b et intranet.  
+
+A noter également que les 3 sites internet n'auront pas un énorme trafic, en effet l'entreprise ne vend qu'en B2B.  
+
 Il est également mentionné dans le cahier des charges d'être en accord avec des valeurs de développement durable.
 
 Afin de peser les pour et les contres des différents logiciel de serveur web, voici un tableau pour les comparer de manière efficace.
