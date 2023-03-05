@@ -8,13 +8,13 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 * Un site vitrine, un site b2b et un intranet
 * Le site b2b et l'intranet nécessitent une base de donnée
-* Un serveur Web afin d'héberger les 3 sites ainsi que la base de donnée
+* Un serveur Web afin de rendre les 3 sites accessibles
 
 ## 2. Identification des besoins techniques découlant de l'étape précédente
 
-Etant donné que les langages utilisés par les 3 sites ainsi que celui de la DB sont imposé par le cahier des charges, il ne reste donc plus qu'à identifier quel type de serveur web utiliser afin d'héberger les fonctionnalités susmentionnées.  
+Etant donné que les langages utilisés par les 3 sites ainsi que la DB sont imposés par le cahier des charges, il ne reste donc plus qu'à identifier quel type de serveur web utiliser afin d'héberger les sites web. 
 
-Le serveur web devra donc être capable de supporter PHP qui est un langage imposé pour les sites b2b et intranet.  
+Le serveur web devra être capable de supporter PHP qui est un langage imposé pour les sites b2b et intranet.  
 
 A noter également que les 3 sites internet n'auront pas un énorme trafic, en effet l'entreprise ne vend qu'en B2B.  
 
@@ -32,6 +32,21 @@ Afin de peser les pour et les contres des différents logiciel de serveur web, v
 
 ## 3. Identification des choix architecturaux à poser
 
+### site vitrine
+* html & css : imposé par le cahier des charges et suffisants pour un prototype
+
+### site de vente en ligne et intranet
+*  php : imposé par le cahier des charges 
+
+### base de donnée
+
+* MySQL : imposé par le cahier des charges 
+
+### serveur web
+
+* Apache 2 : Cette technologie étant largement suffisante pour les besoins de cette entreprise en termes de performance et de trafic supporté, notre choix s'est tourné vers elle. 
+La facilité de configuration est aussi un grand plus et la documentation étant conséquente, cela aidera aussi pour le troubleshooting de part les scripts d'analyse déjà existant.
+En configuration de base, [le nombre de requêtes que Apache2 peut supporter](https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification.) est adéquat avec les besoins de notre client à savoir du b2b et donc un faible trafic
 
 ### Discussion des alternatives possibles  
 
