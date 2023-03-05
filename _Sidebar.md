@@ -7,10 +7,20 @@
 
 # Analyses
 * [[Cloud]]
+* [[Services DNS]]
 * [[Web]]
 * [[Mail]]
 
+# Configurations
+* [[DNS public]]
+* [[Web public]]
+* [[Mail public]]
+
+# Déploiement
+* [[documentation]]
+
+
 # Sécurité
-* [[Cloud]]
+* [[Services DNS]]
 * [[Web]]
 * [[Mail]]
