@@ -18,6 +18,10 @@ Le serveur web devra être capable de supporter PHP qui est un langage imposé p
 
 A noter également que les 3 sites internet n'auront pas un énorme trafic, en effet l'entreprise ne vend qu'en B2B.  
 
+Il faudra 2 SOA, un pour les sites publiques et un pour l'intranet.
+
+Un résolveur sera également nécéssaire pour l'intranet.
+
 Il est également mentionné dans le cahier des charges d'être en accord avec des valeurs de développement durable.
 
 
