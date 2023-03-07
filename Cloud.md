@@ -5,6 +5,13 @@ Responsable : CYBERS Thomas
 Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'évaluation** / validée
 
 ## 1. Identification des besoins fonctionnels pour l'hébergement des containers
+
+* Un support pour la containerisation.
+* L'allocation de ressources nécessaires aux containers.
+* L'isolation et la sécurité des containers.
+* La mise en réseau des containers, pour leurs permettre de communiquer entre eux et avec d'autres services.
+* La surveillance des containers, pour permettre la détection et la résolution rapide des problèmes.
+
 ## 2. Identification des besoins techniques découlant de l'étape précédente
 ## 3. Identification des choix architecturaux à poser :
 ### Discussion des alternatives possibles
