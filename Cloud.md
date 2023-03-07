@@ -48,8 +48,8 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | critère  | AWS| Google Cloud Platform|
 |---|---|---|
 | **prise en charge de la technologie de container**  | oui, prend bien en charge Docker| oui, prend bien en charge Docker   | 
-| **évolutivité**  | oui, installation en 7 étapes [2]| oui, mais nécessite la manipulation de fichier à la source pour la configuration [6]|
-| **performance**  | oui, et peut être optimisé  [3]   | oui|
+| **évolutivité**  | très élevée| très élevée|
+| **performance**  | excellente   | excellente |
 | **facilité d'utilisation** | peu d'étapes [4]  | peu d'étapes [7]|
 | **sécurité** | peu d'étapes [4]  | peu d'étapes [7]|
 | **prix** | peu d'étapes [4]  | peu d'étapes [7]|
