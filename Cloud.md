@@ -32,6 +32,17 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 ### Traduction du choix d'architecture en schéma réseau
 ## 4. Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins
+
+* Prise en charge de la technologie de container : Il faut que le logiciel choisis prenne en charge la technologie de container Docker.
+
+* Évolutivité et performance : Il faut que le logiciel soit capable de gérer l'évolutivité et les performances des containers, notamment en permettant la création et la suppression automatique de containers en fonction de la demande, en équilibrant la charge sur les nœuds hôtes, et en fournissant des outils pour surveiller et optimiser les performances.
+
+* Sécurité : Le logiciel peut-il fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
+
+* Facilité d'utilisation et de gestion : Le logiciel est-il facile à utiliser et à gérer, notamment en fournissant une interface utilisateur conviviale et des outils pour la gestion des versions, la surveillance et la journalisation.
+
+* Coût : Comment le logiciel est-il disponible, sous forme de licence, d'abonnement ou d'option gratuite. Il faut aussi prendre en compte les frais de support et de maintenance.
+
 ### Identification des solutions possibles
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 ### Présentation du choix et justification de la solution sélectionnée
