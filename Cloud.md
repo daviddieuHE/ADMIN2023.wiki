@@ -66,9 +66,11 @@ AWS permet de sélectionner le système d'exploitation, le langage de programmat
 
 Au niveau développement durable, AWS permet aux clients de créer des solutions de développement durable allant du suivi du carbone à la conservation de l'énergie, en passant par la réduction des déchets.
 
+Pour la rentabilité, on ne paye que la puissance de calcul, le stockage et les autres ressources qu'on utilise.
+
 
 ## 5. Synthèse de la solution finale et de son architecture
-Description de l'ensemble et identification des éléments importants de l'infrastructure.  
 
+Pour l'instant, AWS répond à tous les critères et est le service le plus complet pour répondre aux besoins du projet.
 
 ## 6. Sources
