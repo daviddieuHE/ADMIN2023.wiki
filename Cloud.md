@@ -59,6 +59,13 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 ### Présentation du choix et justification de la solution sélectionnée
 
+*AWS : 
+Ce service cloud reste le plus utilisé actuellement dans le monde, malgré ça légère complexité par rapport à d'autre service, il reste quand même simple d'utilisation.
+
+AWS permet de sélectionner le système d'exploitation, le langage de programmation, la plate-forme d'application Web, la base de données et les autres services dont on a besoin. 
+
+Au niveau développement durable, AWS permet aux clients de créer des solutions de développement durable allant du suivi du carbone à la conservation de l'énergie, en passant par la réduction des déchets.
+
 
 ## 5. Synthèse de la solution finale et de son architecture
 Description de l'ensemble et identification des éléments importants de l'infrastructure.  
