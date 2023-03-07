@@ -59,7 +59,7 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 ### Présentation du choix et justification de la solution sélectionnée
 
-*AWS : 
+### AWS : 
 Ce service cloud reste le plus utilisé actuellement dans le monde, malgré ça légère complexité par rapport à d'autre service, il reste quand même simple d'utilisation.
 
 AWS permet de sélectionner le système d'exploitation, le langage de programmation, la plate-forme d'application Web, la base de données et les autres services dont on a besoin. 
