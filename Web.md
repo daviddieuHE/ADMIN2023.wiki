@@ -35,7 +35,7 @@ Il est également mentionné dans le cahier des charges d'être en accord avec d
 
 ### Détermination des critères de choix en regard de la demande du client
 
-**site vitrine**. 
+**site vitrine**
 
 html & css : imposé par le cahier des charges et suffisants pour un prototype
 
