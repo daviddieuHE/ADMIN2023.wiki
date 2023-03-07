@@ -57,6 +57,8 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 | **prix** | tarification complexe mais flexible  | tarification simple mais fixe|
 
 ### Présentation du choix et justification de la solution sélectionnée
+
+
 ## 5. Synthèse de la solution finale et de son architecture
 Description de l'ensemble et identification des éléments importants de l'infrastructure.  
 
