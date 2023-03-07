@@ -2,6 +2,8 @@
 
 Responsable : DIEU David
 
+Groupe : 2TL1-8
+
 Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'évaluation** / validée
 
 ## 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service
