@@ -2,8 +2,7 @@
 * [[Home]]
 
 # Schémas réseaux
-* [[Haut niveau]]
-* [[Services]]
+* [[architecture]]
 
 # Analyses
 * [[Cloud]]
