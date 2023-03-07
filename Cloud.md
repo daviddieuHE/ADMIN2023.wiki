@@ -29,9 +29,10 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 * Intégration avec les autres services : Le service cloud doit pouvoir s'intégrer avec d'autres services cloud pour permettre l'utilisation de fonctions avancées telles que le stockage de données, la gestion des bases de données.
 
 ## 3. Identification des choix architecturaux à poser :
-### Discussion des alternatives possibles
-### Justification du choix posé
 ### Traduction du choix d'architecture en schéma réseau
+
+![schéma réseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/Sche%CC%81ma%20V1.png)
+
 ## 4. Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins
 
