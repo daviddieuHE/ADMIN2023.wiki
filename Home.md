@@ -9,7 +9,7 @@
 ## Répartition des tâches
 
 ### Analyses 
-* **Analyse Mail** - CYBERS Thomas
+* **Analyse Cloud** - CYBERS Thomas
 * **Analyse Web** - DIEU David
 
 
