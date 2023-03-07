@@ -2,7 +2,7 @@
 
 Responsable : CYBERS Thomas
 Groupe : 2TL1-8
-Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'évaluation** / validée
+Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours d'évaluation** / validée
 
 ## 1. Identification des besoins fonctionnels pour l'hébergement des containers
 
@@ -54,7 +54,6 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | **sécurité** | très haute  | très haute|
 | **prix** | tarification complexe mais flexible  | tarification simple mais fixe|
 
-### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 ### Présentation du choix et justification de la solution sélectionnée
 ## 5. Synthèse de la solution finale et de son architecture
 Description de l'ensemble et identification des éléments importants de l'infrastructure.  
