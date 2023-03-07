@@ -44,6 +44,16 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 * Coût : Comment le logiciel est-il disponible, sous forme de licence, d'abonnement ou d'option gratuite. Il faut aussi prendre en compte les frais de support et de maintenance.
 
 ### Identification des solutions possibles
+
+| critère  | AWS| Google Cloud Platform|
+|---|---|---|
+| **prise en charge de Docker**  | oui, et maintenu par la fondation Apache [1]| oui [5]   | 
+| **évolutivité**  | oui, installation en 7 étapes [2]| oui, mais nécessite la manipulation de fichier à la source pour la configuration [6]|
+| **performance**  | oui, et peut être optimisé  [3]   | oui|
+| **facilité d'utilisation** | peu d'étapes [4]  | peu d'étapes [7]|
+| **sécurité** | peu d'étapes [4]  | peu d'étapes [7]|
+| **prix** | peu d'étapes [4]  | peu d'étapes [7]|
+
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 ### Présentation du choix et justification de la solution sélectionnée
 ## 5. Synthèse de la solution finale et de son architecture
