@@ -13,6 +13,19 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 * La surveillance des containers, pour permettre la détection et la résolution rapide des problèmes.
 
 ## 2. Identification des besoins techniques découlant de l'étape précédente
+
+* Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers. Il doit fournir un hyperviseur pour permettre l'isolation des containers.
+
+* Gestion des ressources : Le service cloud doit être capable de gérer les ressources de manière efficace, notamment en allouant les ressources nécessaires pour chaque container.
+
+* Sécurité : Le service cloud doit fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
+
+* Mise en réseau : Le service cloud doit fournir une infrastructure réseau pour permettre la communication entre les containers et d'autres services.
+
+* Surveillance et journalisation : Le service cloud doit fournir des outils pour surveiller et journaliser les performances et l'utilisation des containers.
+
+* Intégration avec les autres services : Le service cloud doit pouvoir s'intégrer avec d'autres services cloud pour permettre l'utilisation de fonctions avancées telles que le stockage de données, la gestion des bases de données.
+
 ## 3. Identification des choix architecturaux à poser :
 ### Discussion des alternatives possibles
 ### Justification du choix posé
