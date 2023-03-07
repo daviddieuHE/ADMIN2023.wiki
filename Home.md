@@ -2,7 +2,7 @@
 
 ## Informations sur le groupe
 
-* CYBERS Thomas | ThomasCyber
+* CYBERS Thomas | ThomasCybers
 * DIEU David | DavidDieuHE
 
 
