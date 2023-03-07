@@ -66,7 +66,9 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 
 **site de vente en ligne et intranet** : php 
 
-**base de donnée** : MySQL : imposé par le cahier des charges 
+**base de donnée** : MySQL 
+
+**serveur web** : Apache 2
 
 ## 6. Sources
 
