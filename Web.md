@@ -20,7 +20,32 @@ A noter également que les 3 sites internet n'auront pas un énorme trafic, en e
 
 Il est également mentionné dans le cahier des charges d'être en accord avec des valeurs de développement durable.
 
-Afin de peser les pour et les contres des différents logiciel de serveur web, voici un tableau pour les comparer de manière efficace.
+
+## 3. Identification des choix architecturaux à poser
+
+### Traduction du choix d'architecture en schéma réseau
+
+
+## 4. Choix des solutions logicielles
+
+### Détermination des critères de choix en regard de la demande du client
+
+**site vitrine**. 
+
+html & css : imposé par le cahier des charges et suffisants pour un prototype
+
+**site de vente en ligne et intranet**
+
+php : imposé par le cahier des charges 
+
+**base de donnée**
+
+MySQL : imposé par le cahier des charges 
+
+
+### Identification des solutions possibles
+
+Les languages relatifs aux sites web et la technologie de la DB étant imposé par le cahier des charges, il ne reste plus qu'à trouver quel service utiliser pour le serveur web.
 
 | critère  | Apache2| NGINX|
 |---|---|---|
@@ -29,38 +54,19 @@ Afin de peser les pour et les contres des différents logiciel de serveur web, v
 | **supporte un trafic modéré**  | oui, et peut être optimisé  [3]   | oui|
 | **difficulté de configuration** | peu d'étapes [4]  | peu d'étapes [7]|
 
-
-## 3. Identification des choix architecturaux à poser
-
-### site vitrine
-* html & css : imposé par le cahier des charges et suffisants pour un prototype
-
-### site de vente en ligne et intranet
-*  php : imposé par le cahier des charges 
-
-### base de donnée
-
-* MySQL : imposé par le cahier des charges 
-
-### serveur web
+### Présentation du choix et justification de la solution sélectionnée
 
 * Apache 2 : Cette technologie étant largement suffisante pour les besoins de cette entreprise en termes de performance et de trafic supporté, notre choix s'est tourné vers elle. 
 La facilité de configuration est aussi un grand plus et la documentation étant conséquente, cela aidera aussi pour le troubleshooting de part les scripts d'analyse déjà existant.
 En configuration de base, [le nombre de requêtes que Apache2 peut supporter](https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification.) est adéquat avec les besoins de notre client à savoir du b2b et donc un faible trafic
 
-### Discussion des alternatives possibles  
-
-Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...  
-
-### Justification du choix posé
-### Traduction du choix d'architecture en schéma réseau
-## 4. Choix des solutions logicielles
-### Détermination des critères de choix en regard de la demande du client
-### Identification des solutions possibles
-### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
-### Présentation du choix et justification de la solution sélectionnée
 ## 5. Synthèse de la solution finale et de son architecture
-Description de l'ensemble et identification des éléments importants de la configuration.  
+
+**site vitrine** : html & css
+
+**site de vente en ligne et intranet** : php 
+
+**base de donnée** : MySQL : imposé par le cahier des charges 
 
 ## 6. Sources
 
