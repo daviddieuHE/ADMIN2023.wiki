@@ -50,9 +50,9 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | **prise en charge de la technologie de container**  | oui, prend bien en charge Docker| oui, prend bien en charge Docker   | 
 | **évolutivité**  | très élevée| très élevée|
 | **performance**  | excellente   | excellente |
-| **facilité d'utilisation** | peu d'étapes [4]  | peu d'étapes [7]|
-| **sécurité** | peu d'étapes [4]  | peu d'étapes [7]|
-| **prix** | peu d'étapes [4]  | peu d'étapes [7]|
+| **facilité d'utilisation** | moyenne, plus compliquée pour des débutants | excellente|
+| **sécurité** | très haute  | très haute|
+| **prix** | tarification complexe mais flexible  | tarification simple mais fixe|
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 ### Présentation du choix et justification de la solution sélectionnée
