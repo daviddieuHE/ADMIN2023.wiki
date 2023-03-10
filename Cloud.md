@@ -74,3 +74,8 @@ Pour la rentabilité, on ne paye que la puissance de calcul, le stockage et les 
 Pour l'instant, AWS répond à tous les critères et est le service le plus complet pour répondre aux besoins du projet.
 
 ## 6. Sources
+
+* Gloryittechnologies, Comparaison du cloud: AWS vs Azure vs Google Cloud, https://fre.gloryittechnologies.com/ , 06/03/2023
+* Amazon, Le développement durable chez AWS, https://aws.amazon.com/fr/sustainability/ , 06/03/2023
+* Mohd Monish, AWS vs. AZURE vs. Google Cloud | Top 3 Cloud Platform Comparison, 12/08/2022, https://www.cloudthat.com/resources/blog/aws-vs-azure-vs-google-cloud-top-3-cloud-platform-comparison-2 , 06/03/2023
+* alfa-safety, Conteneur, Docker, fonctionnement et avantages pour héberger ses applications ?, 02/11/2021, https://www.alfa-safety.fr/blog/conteneur-docker-fonctionnement-et-avantages-pour-heberger-ses-applications , 06/03/2023
