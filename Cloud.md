@@ -6,19 +6,12 @@ Groupe : 2TL1-8
 
 Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours d'évaluation** / validée
 
-## 1. Identification des besoins fonctionnels pour l'hébergement des containers
 
-* Un support pour la containerisation.
-* L'allocation de ressources nécessaires aux containers.
-* L'isolation et la sécurité des containers.
-* La mise en réseau des containers, pour leurs permettre de communiquer entre eux et avec d'autres services.
-* La surveillance des containers, pour permettre la détection et la résolution rapide des problèmes.
+## 1. Identification des besoins pour l'hébergement des containers
 
-## 2. Identification des besoins techniques découlant de l'étape précédente
+* Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers.
 
-* Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers. Il doit fournir un hyperviseur pour permettre l'isolation des containers.
-
-* Gestion des ressources : Le service cloud doit être capable de gérer les ressources de manière efficace, notamment en allouant les ressources nécessaires pour chaque container.
+* Gestion des ressources : Le service cloud doit être capable de gérer les ressources de manière efficace, notamment en allouant les ressources nécessaires pour chaque container. Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc).
 
 * Sécurité : Le service cloud doit fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
 
@@ -26,14 +19,8 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 * Surveillance et journalisation : Le service cloud doit fournir des outils pour surveiller et journaliser les performances et l'utilisation des containers.
 
-* Intégration avec les autres services : Le service cloud doit pouvoir s'intégrer avec d'autres services cloud pour permettre l'utilisation de fonctions avancées telles que le stockage de données, la gestion des bases de données.
 
-## 3. Identification des choix architecturaux à poser :
-### Traduction du choix d'architecture en schéma réseau
-
-![schéma réseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/Sche%CC%81ma%20V1.png)
-
-## 4. Choix des solutions d'hébergement
+## 2. Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins
 
 * Prise en charge de la technologie de container : Il faut que le logiciel choisis prenne en charge la technologie de container Docker.
@@ -69,11 +56,11 @@ Au niveau développement durable, AWS permet aux clients de créer des solutions
 Pour la rentabilité, on ne paye que la puissance de calcul, le stockage et les autres ressources qu'on utilise.
 
 
-## 5. Synthèse de la solution finale et de son architecture
+## 3. Synthèse de la solution finale et de son architecture
 
 Pour l'instant, AWS répond à tous les critères et est le service le plus complet pour répondre aux besoins du projet.
 
-## 6. Sources
+## 4. Sources
 
 * Gloryittechnologies, Comparaison du cloud: AWS vs Azure vs Google Cloud, https://fre.gloryittechnologies.com/ , 06/03/2023
 * Amazon, Le développement durable chez AWS, https://aws.amazon.com/fr/sustainability/ , 06/03/2023
