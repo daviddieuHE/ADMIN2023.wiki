@@ -21,9 +21,9 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 ### Alternatives possibles
 
-* VPS : C'est défini comme une machine virtuelle utilisant les ressources d'un serveur physique afin d'héberger plusieurs serveurs virtuels indépendants. Ce système offre des fonctionnalités équivalentes à celles d'un serveur dédié classique. L'utilisateur dispose d'un haut niveau de contrôle et de personnalisation tout en ayant la garantie de l'indépendance d'accès à son serveur privé. [2]
+* VPS : C'est défini comme une machine virtuelle utilisant les ressources d'un serveur physique afin d'héberger plusieurs serveurs virtuels indépendants. Ce système offre des fonctionnalités équivalentes à celles d'un serveur dédié classique. L'utilisateur dispose d'un haut niveau de contrôle et de personnalisation tout en ayant la garantie de l'indépendance d'accès à son serveur privé. [1]
 
-* CAAS : C'est un service cloud qui permet la gestion et le déploiement des applications basée sur des conteneurs. Les fournisseurs de CaaS mettent à disposition une plateforme d'orchestration qui permet de déployer et de gérer les conteneurs. Le CaaS aide les développeurs à créer des applications conteneurisées plus sécurisées et évolutives, tout en permettant aux utilisateurs d'acheter uniquement les ressources nécessaires et de réaliser des économies tout en gagnant en efficacité. [3]
+* CAAS : C'est un service cloud qui permet la gestion et le déploiement des applications basée sur des conteneurs. Les fournisseurs de CaaS mettent à disposition une plateforme d'orchestration qui permet de déployer et de gérer les conteneurs. Le CaaS aide les développeurs à créer des applications conteneurisées plus sécurisées et évolutives, tout en permettant aux utilisateurs d'acheter uniquement les ressources nécessaires et de réaliser des économies tout en gagnant en efficacité. [2]
 
 Nous pensons nous diriger vers un service CaaS comme solution, du a sa facilité de déploiement, sa sécurité et son évolutivité.
 
@@ -41,13 +41,13 @@ Nous pensons nous diriger vers un service CaaS comme solution, du a sa facilité
 
 ### Identification des solutions possibles
 
-| critère  | AWS| Google Cloud Platform|
+| critère  | Amazon Elastic Cloud Kubernetes (EKS) | Google Kubernetes Engine (GKE) | Microsoft Azure Kubernetes Service (AKS) |
 |---|---|---|
-| **utilisation des containers**  | oui | oui | 
-| **sécurité**  | | |
-| **facilité d'utilisation** | moyenne, plus compliquée pour des débutants | excellente|
-| **Développement durable** | | |
-| **prix** | tarification complexe mais flexible  | tarification simple mais fixe|
+| **utilisation des containers**  | oui | oui | oui |
+| **sécurité**  | Haut niveau d'isolation et de sécurité [3] | | |
+| **facilité d'utilisation** [4] | Plus d'étapes que ses concurrents | Facile a mettre en place | Aussi facile à mettre en place |
+| **Développement durable** | | | |
+| **prix** | tarification complexe mais flexible  | tarification simple mais fixe| |
 
 ### Présentation du choix et justification de la solution sélectionnée
 
@@ -65,12 +65,16 @@ Pour la rentabilité, on ne paye que la puissance de calcul, le stockage et les 
 
 Pour l'instant, AWS répond à tous les critères et est le service le plus complet pour répondre aux besoins du projet.
 
-## 4. Sources
+## 4. Bibliographie
 
-[1] https://blog.dyma.fr/docker-et-ses-conteneurs/#:~:text=Docker%20utilise%20%C3%A9galement%20les%20control,lecture%20%2F%20%C3%A9criture%20disques%20etc).
-[2] https://blog.hubspot.fr/website/vps
-[3] https://www.redhat.com/fr/topics/cloud-computing/what-is-caas
-[4]
+[1] https://blog.hubspot.fr/website/vps
+
+[2] https://www.redhat.com/fr/topics/cloud-computing/what-is-caas
+
+[3] https://www.logiciels.pro/logiciel-saas/amazon-ecs-2/
+
+[4] https://www.youtube.com/watch?v=xLmKQjdO2pg&ab_channel=BoltOps
+
 [5]
 
 * Gloryittechnologies, Comparaison du cloud: AWS vs Azure vs Google Cloud, https://fre.gloryittechnologies.com/ , 06/03/2023
