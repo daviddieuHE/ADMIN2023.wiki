@@ -7,46 +7,46 @@ Groupe : 2TL1-8
 Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours d'évaluation** / validée
 
 
-## 1. Identification des besoins pour l'hébergement des containers
+## 1. Identification des besoins pour l'infrastructure d'hébergement
 
-* Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers.
+* L'entreprise a besoin d'une infrastructure basée sur des containers, afin de pouvoir héberger celle-ci dans le cloud.
 
-* Gestion des ressources : Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc)[1].
+* La sécurisation de la nouvelle infrastructure d’hébergement des services informatiques.
 
-* Sécurité : Le service cloud doit fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
+* La facilité de prise en main, c'est la première fois que l'entreprise va utiliser des containers.
 
-* Mise en réseau : Le service cloud doit fournir une infrastructure réseau pour permettre la communication entre les containers et d'autres services.
-
-* Surveillance et journalisation : Le service cloud doit fournir des outils pour surveiller et journaliser les performances et l'utilisation des containers.
-
+* L’intégration de critères "Développement Durable".
 
 ## 2. Choix des solutions d'hébergement
+
+### Alternatives possibles
+
+* VPS : C'est défini comme une machine virtuelle utilisant les ressources d'un serveur physique afin d'héberger plusieurs serveurs virtuels indépendants. Ce système offre des fonctionnalités équivalentes à celles d'un serveur dédié classique. L'utilisateur dispose d'un haut niveau de contrôle et de personnalisation tout en ayant la garantie de l'indépendance d'accès à son serveur privé. [2]
+
+* CAAS : C'est un service cloud qui permet la gestion et le déploiement des applications basée sur des conteneurs. Les fournisseurs de CaaS mettent à disposition une plateforme d'orchestration qui permet de déployer et de gérer les conteneurs. Le CaaS aide les développeurs à créer des applications conteneurisées plus sécurisées et évolutives, tout en permettant aux utilisateurs d'acheter uniquement les ressources nécessaires et de réaliser des économies tout en gagnant en efficacité. [3]
+
+Nous pensons nous diriger vers un service CaaS comme solution, du a sa facilité de déploiement, sa sécurité et son évolutivité.
+
 ### Détermination des critères de choix en regard des besoins
 
 * Prise en charge de la technologie de container : Il faut que le logiciel choisis prenne en charge la technologie de container Docker.
 
-* Évolutivité et performance : Il faut que le logiciel soit capable de gérer l'évolutivité et les performances des containers, notamment en permettant la création et la suppression automatique de containers en fonction de la demande, en équilibrant la charge sur les nœuds hôtes, et en fournissant des outils pour surveiller et optimiser les performances.
+* Sécurité : La sécurisation des services délocalisés dans le Cloud. La gestion de l'accès à internet et aux services internes et externes par les employés.
 
-* Sécurité : Le logiciel peut-il fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
+* Facilité d'utilisation : Le logiciel est-il facile à utiliser et à gérer, notamment en fournissant une interface utilisateur conviviale et des outils pour la gestion des versions.
 
-* Facilité d'utilisation et de gestion : Le logiciel est-il facile à utiliser et à gérer, notamment en fournissant une interface utilisateur conviviale et des outils pour la gestion des versions, la surveillance et la journalisation.
+* Développement durable : Le service utilisé est-il en phase avec les valeurs du développement durable ?
 
-* Coût : Comment le logiciel est-il disponible, sous forme de licence, d'abonnement ou d'option gratuite. Il faut aussi prendre en compte les frais de support et de maintenance.
-
-### Alternatives possibles
-
-* VPS : 
-* CAAS : C'est un service cloud qui permet la gestion et le déploiement des applications basée sur des conteneurs. Les fournisseurs de CaaS mettent à disposition une plateforme d'orchestration qui permet de déployer et de gérer les conteneurs. Le CaaS aide les développeurs à créer des applications conteneurisées plus sécurisées et évolutives, tout en permettant aux utilisateurs d'acheter uniquement les ressources nécessaires et de réaliser des économies tout en gagnant en efficacité. [3]
+* Coût : Quelle est la tarification du service utilisé ?
 
 ### Identification des solutions possibles
 
 | critère  | AWS| Google Cloud Platform|
 |---|---|---|
-| **prise en charge de la technologie de container**  | oui, prend bien en charge Docker| oui, prend bien en charge Docker   | 
-| **évolutivité**  | très élevée| très élevée|
-| **performance**  | excellente   | excellente |
+| **utilisation des containers**  | oui | oui | 
+| **sécurité**  | | |
 | **facilité d'utilisation** | moyenne, plus compliquée pour des débutants | excellente|
-| **sécurité** | très haute  | très haute|
+| **Développement durable** | | |
 | **prix** | tarification complexe mais flexible  | tarification simple mais fixe|
 
 ### Présentation du choix et justification de la solution sélectionnée
@@ -68,7 +68,7 @@ Pour l'instant, AWS répond à tous les critères et est le service le plus comp
 ## 4. Sources
 
 [1] https://blog.dyma.fr/docker-et-ses-conteneurs/#:~:text=Docker%20utilise%20%C3%A9galement%20les%20control,lecture%20%2F%20%C3%A9criture%20disques%20etc).
-[2]
+[2] https://blog.hubspot.fr/website/vps
 [3] https://www.redhat.com/fr/topics/cloud-computing/what-is-caas
 [4]
 [5]
