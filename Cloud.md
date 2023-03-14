@@ -11,7 +11,7 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 * Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers.
 
-* Gestion des ressources : Le service cloud doit être capable de gérer les ressources de manière efficace, notamment en allouant les ressources nécessaires pour chaque container. Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc).
+* Gestion des ressources : Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc).
 
 * Sécurité : Le service cloud doit fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
 
