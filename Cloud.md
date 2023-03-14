@@ -11,7 +11,7 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 
 * Support de la virtualisation : Le service cloud doit être capable de prendre en charge la virtualisation pour permettre l'exécution des containers.
 
-* Gestion des ressources : Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc).
+* Gestion des ressources : Allocation des ressources nécessaires pour chaque container (RAM, CPU, accès réseaux et lecture / écriture disques etc)[1].
 
 * Sécurité : Le service cloud doit fournir des mécanismes de sécurité pour les containers, tels que l'isolation de l'espace utilisateur, l'isolation du réseau et la sécurité des données. Il doit également fournir des outils pour la gestion des accès et des autorisations.
 
@@ -32,6 +32,11 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 * Facilité d'utilisation et de gestion : Le logiciel est-il facile à utiliser et à gérer, notamment en fournissant une interface utilisateur conviviale et des outils pour la gestion des versions, la surveillance et la journalisation.
 
 * Coût : Comment le logiciel est-il disponible, sous forme de licence, d'abonnement ou d'option gratuite. Il faut aussi prendre en compte les frais de support et de maintenance.
+
+### Alternatives possibles
+
+* VPS : 
+* CAAS : C'est un service cloud qui permet la gestion et le déploiement des applications basée sur des conteneurs. Les fournisseurs de CaaS mettent à disposition une plateforme d'orchestration qui permet de déployer et de gérer les conteneurs. Le CaaS aide les développeurs à créer des applications conteneurisées plus sécurisées et évolutives, tout en permettant aux utilisateurs d'acheter uniquement les ressources nécessaires et de réaliser des économies tout en gagnant en efficacité. [3]
 
 ### Identification des solutions possibles
 
@@ -61,6 +66,12 @@ Pour la rentabilité, on ne paye que la puissance de calcul, le stockage et les 
 Pour l'instant, AWS répond à tous les critères et est le service le plus complet pour répondre aux besoins du projet.
 
 ## 4. Sources
+
+[1] https://blog.dyma.fr/docker-et-ses-conteneurs/#:~:text=Docker%20utilise%20%C3%A9galement%20les%20control,lecture%20%2F%20%C3%A9criture%20disques%20etc).
+[2]
+[3] https://www.redhat.com/fr/topics/cloud-computing/what-is-caas
+[4]
+[5]
 
 * Gloryittechnologies, Comparaison du cloud: AWS vs Azure vs Google Cloud, https://fre.gloryittechnologies.com/ , 06/03/2023
 * Amazon, Le développement durable chez AWS, https://aws.amazon.com/fr/sustainability/ , 06/03/2023
