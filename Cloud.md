@@ -42,7 +42,7 @@ Nous pensons nous diriger vers un service CaaS comme solution, du a sa facilité
 ### Identification des solutions possibles
 
 | critère  | Amazon Elastic Cloud Kubernetes (EKS) | Google Kubernetes Engine (GKE) | Microsoft Azure Kubernetes Service (AKS) |
-|---|---|---|
+|---|---|---|---|
 | **utilisation des containers**  | oui | oui | oui |
 | **sécurité**  | Haut niveau d'isolation et de sécurité [3] | | |
 | **facilité d'utilisation** [4] | Plus d'étapes que ses concurrents | Facile a mettre en place | Aussi facile à mettre en place |
