@@ -31,7 +31,7 @@ Il est également mentionné dans le cahier des charges d'être en accord avec d
 
 ### Traduction du choix d'architecture en schéma réseau
 
-![schéma réseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/Sche%CC%81ma%20V1.png)
+![schéma réseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/schema_V2.png)
 
 ## 4. Choix des solutions logicielles
 
