@@ -62,6 +62,10 @@ Les languages relatifs aux sites web et la technologie de la DB étant imposé p
 | **compatible PHP**  | oui, installation en 7 étapes [2]| oui, mais nécessite la manipulation de fichier à la source pour la configuration [6]|
 | **supporte un trafic modéré**  | oui, et peut être optimisé  [3]   | oui|
 | **difficulté de configuration** | peu d'étapes [4]  | peu d'étapes [7]|
+| **sécurité** | lorem ipsum  | lorem ipsum |
+| **multi hosting** | lorem ipsum  | lorem ipsum |
+
+
 
 ### Présentation du choix et justification de la solution sélectionnée
 
