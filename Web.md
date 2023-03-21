@@ -20,7 +20,7 @@ Le serveur web devra être capable de supporter PHP qui est un langage imposé p
 
 A noter également que les 3 sites internet n'auront pas un énorme trafic, en effet l'entreprise ne vend qu'en B2B.
 
-Le site intranet doit être accessible depuis le réseau interne, alors que le site B2B et le site vitrine le seront depuis l'extérieur.  
+Le site intranet doit être accessible depuis le réseau interne, alors que le site B2B et le site vitrine le seront depuis l'extérieur, il faudra donc faire attention à l'emplacement de la DB afin qu'elle reste en sécurité malgré les accès aux sites depuis internet.  
 
 Il faudra 2 SOA, un pour les sites publiques et un pour l'intranet.
 
