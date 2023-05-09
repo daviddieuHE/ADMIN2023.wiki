@@ -20,5 +20,6 @@
 
 # Sécurité
 * [[Services DNS]]
+* [[Cloud]]
 * [[Web]]
 * [[Mail]]
