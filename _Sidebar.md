@@ -19,6 +19,6 @@
 
 
 # Sécurité
-* [[Analyse sécurité services DNS]]
+* [[Analyse sécurité service DNS]]
 * [[Analyse sécurité Web]]
 * [[Analyse sécurité Mail]]
