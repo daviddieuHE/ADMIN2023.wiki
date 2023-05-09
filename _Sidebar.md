@@ -20,6 +20,5 @@
 
 # Sécurité
 * [[Analyse sécurité services DNS]]
-* [[Analyse sécurité Cloud]]
 * [[Analyse sécurité Web]]
 * [[Analyse sécurité Mail]]
