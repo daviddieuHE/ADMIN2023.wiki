@@ -15,13 +15,13 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 **Ransomwares :** La prise en otage des données de l'entreprise et l'impossibilité pour celle ci de répondre aux besoins de ses clients.
 
-**Injection SQL :** 
+**Injection SQL :** Les attaquants peuvent injecter du code malveillant dans la base de données via les formulaires de saisie d'informations sur le site vitrine ou B2B, ce qui peut entraîner la violation de données.
 
 **Attaque DDos :**  Ces attaques saturent les sites avec un trafic massif dans le but de le rendre indisponible pour les utilisateurs.
 
 **Vulnérabilité zero-day :** Une faiblesse inconnue par l'entreprise et exploitée par des personnes malveillantes pourrait compromettre les activités de l'entreprise. 
 
-**Attaque par ingénierie sociale :**
+**Attaque par ingénierie sociale :** Parfois, les menaces peuvent provenir de l'intérieur de l'entreprise. Un employé mécontent ou négligent peut causer des dommages significatifs.
 
 
 ## 3. Classifications des menaces en fonction du risque 
@@ -29,13 +29,14 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | **Menace** | **Probabilité d'impact** | **Estimation du risque** | **Contre-mesure** |
 |------------|--------------------------|--------------------------|-------------------|
 | Ransomwares | fort | élevé| backup des informations essentiels de fonctionnement de l'entreprise hors site |
-| Injection SQL| fort | Elevé| 4 |
-| Attaque DDos | moyen (en fonction du service touché) | Elevé| 4 |
-| Vulnérabilité zero-day| fort | Elevé| 4 |
-| Attaque par ingénierie sociale| faible | Elevé| 4 |
+| Injection SQL| fort | Elevé| empêché la saisie sur le site vitrine et filtrer les  |
+| Attaque DDos | moyen (en fonction du service touché) | Elevé| avoir plusieurs serveurs |
+| Vulnérabilité zero-day| fort | Elevé| Mise à jour régulières |
+| Attaque par ingénierie sociale| faible | Elevé| former les employés à être averti de se genre d'attaque |
 | Intrusion physique à une machine de l'entreprise | faible | Elevé | Accès sécurisés par badge d'identification personnel |
 
 ## 4. Identification des contre-mesures
+
 
 
 ## 5. Mise en place des contre-mesures
@@ -46,3 +47,8 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 7. Plan de maintenance
 
+* Mise à jours réguliers 
+
+* Plan d'urgence 
+
+* Monitoring de l'activité : vérification des requêtes  
