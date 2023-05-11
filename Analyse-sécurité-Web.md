@@ -26,6 +26,8 @@ Attaque par ingénierie sociale :
 ## 3. Classifications des menaces en fonction du risque 
 
 | **Menace** | **Probabilité d'impact** | **Estimation du risque** | **Contre-mesure** |
+|
+|----------------------------|--------------------------|--------------------------------------------------------------|
 | 1 | 2 | 3 | 4 |
 | 1 | 2 | 3 | 4 |
 | 1 | 2 | 3 | 4 |
