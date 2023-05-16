@@ -10,13 +10,7 @@
 * [[Mail]]
 
 # Configurations
-* [[DNS public]]
-* [[Web public]]
-* [[Mail public]]
-
-# Déploiement
-* [[documentation]]
-
+* [[Guide de maintenance]]
 
 # Sécurité
 * [[Analyse sécurité service DNS]]
