@@ -42,44 +42,34 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 4. Identification des contre-mesures
 
-| **Menace** | **Contre-mesure** |
-|------------|-------------------|
-| Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise hors site |
-| | Éduquer les employés aux menaces éventuels afin d'être vigilant aux pieces jointes ou aux périphériques dont la provenance est inconnue |
-| Injection SQL| valider les entrées avant de les traiter |
-| | limiter les privilèges d'écriture au moins d'utilisateurs possibles |
-| Attaque DDos | Utiliser des services de mitigation DDoS pour filtrer le trafic |
-| | Utiliser un réseau de distribution de contenu, en ayant plusieurs serveurs situés à plusieurs endroits, cela permet d'absorber une attaque DDoS |
-| Vulnérabilité zero-day| Utiliser des logiciels de monitoring de comportement suspect |
-| | Mettre à jour régulièrement les différents systèmes et logiciels afin de profiter des derniers correctifs de sécurités |
-| Attaque par ingénierie sociale| Former les employés à être averti de se genre d'attaque |
-| | Avoir des politiques de gestions d'informations sensibles |
-| Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel |
-| | mettre en place un systeme d'alarme et de vidéosurveillance |
-| Vol de données de l'entreprise ou problème de confidentialité | Connexion https et sécurisation de la db |
-| | Mettre en place des solutions de cryptage des données | 
-| Prise de contrôle du VPS par une personne non autorisée | Utilisation de mot de passe robuste |
-| | authentification à deux facteurs pour se connecter au vps |
+| **Menace** | **Contre-mesure** | **Mise en place** |
+|------------|-------------------|-------------------|
+| Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise hors site | Oui |
+| | Éduquer les employés aux menaces éventuels afin d'être vigilant aux pieces jointes ou aux périphériques dont la provenance est inconnue | Oui |
+| Injection SQL| valider les entrées avant de les traiter | Oui |
+| | limiter les privilèges d'écriture au moins d'utilisateurs possibles | Oui |
+| Attaque DDos | Utiliser des services de mitigation DDoS pour filtrer le trafic | Non |
+| | Utiliser un réseau de distribution de contenu, en ayant plusieurs serveurs situés à plusieurs endroits, cela permet d'absorber une attaque DDoS | Non |
+| Vulnérabilité zero-day| Utiliser des logiciels de monitoring de comportement suspect | Non |
+| | Mettre à jour régulièrement les différents systèmes et logiciels afin de profiter des derniers correctifs de sécurités | Non |
+| Attaque par ingénierie sociale| Former les employés à être averti de se genre d'attaque | Oui |
+| | Avoir des politiques de gestions d'informations sensibles | Oui |
+| Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel | Oui |
+| | mettre en place un systeme d'alarme et de vidéosurveillance | Oui |
+| Vol de données de l'entreprise ou problème de confidentialité | Connexion https et sécurisation de la db | Oui |
+| | Mettre en place des solutions de cryptage des données |  Non |
+| Prise de contrôle du VPS par une personne non autorisée | Utilisation de mot de passe robuste | Oui |
+| | authentification à deux facteurs pour se connecter au vps | Oui |
 
-## 5. Mise en place des contre-mesures
 
-| **Menace** | **Contre-mesure mise en place** |
-|------------|---------------------------------|
-| Ransomwares |  |
-| Vulnérabilité zero-day|  |
-| Attaque par ingénierie sociale|  |
-| Intrusion physique à une machine de l'entreprise | |
-| Vol de données de l'entreprise ou problème de confidentialité |  |
-| Prise de contrôle du VPS par une personne non autorisée |  |
-
-## 6. Documentation des risques résiduels
+## 5. Documentation des risques résiduels
 
 | **Menace** | **Contre-mesure non mise en place** |
 |------------|-------------------------------------|
 | Injection SQL|  |
 | Attaque DDos |  |
 
-## 7. Plan de maintenance
+## 6. Plan de maintenance
 
 * Mise à jours réguliers 
 
