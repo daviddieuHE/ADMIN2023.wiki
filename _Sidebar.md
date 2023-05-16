@@ -9,8 +9,9 @@
 * [[Web]]
 * [[Mail]]
 
-# Configurations
-* [[Guide de maintenance]]
+# Guide de maintenance
+* [[Intranet]]
+* [[Public]]
 
 # Sécurité
 * [[Analyse sécurité service DNS]]
