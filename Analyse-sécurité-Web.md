@@ -44,20 +44,32 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 | **Menace** | **Contre-mesure** |
 |------------|-------------------|
-| Ransomwares | backup des informations essentiels de fonctionnement de l'entreprise hors site |
-| Injection SQL| empêché la saisie sur le site vitrine et filtrer les  |
-| Attaque DDos | avoir plusieurs serveurs |
+| Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise hors site |
+| Injection SQL| Empêché la saisie sur le site vitrine et filtrer les  |
+| Attaque DDos | Avoir plusieurs serveurs |
 | Vulnérabilité zero-day| Mise à jour régulières |
-| Attaque par ingénierie sociale| former les employés à être averti de se genre d'attaque |
+| Attaque par ingénierie sociale| Former les employés à être averti de se genre d'attaque |
 | Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel |
-| Vol de données de l'entreprise ou problème de confidentialité | connexion https et sécurisation de la db |
-| Prise de contrôle du VPS par une personne non autorisée | utilisation de mot de passe robuste |
+| Vol de données de l'entreprise ou problème de confidentialité | Connexion https et sécurisation de la db |
+| Prise de contrôle du VPS par une personne non autorisée | Utilisation de mot de passe robuste |
 
 ## 5. Mise en place des contre-mesures
 
+| **Menace** | **Contre-mesure mise en place** |
+|------------|---------------------------------|
+| Ransomwares |  |
+| Vulnérabilité zero-day|  |
+| Attaque par ingénierie sociale|  |
+| Intrusion physique à une machine de l'entreprise | A|
+| Vol de données de l'entreprise ou problème de confidentialité |  |
+| Prise de contrôle du VPS par une personne non autorisée |  |
 
 ## 6. Documentation des risques résiduels
 
+| **Menace** | **Contre-mesure non mise en place** |
+|------------|-------------------------------------|
+| Injection SQL|   |
+| Attaque DDos |  |
 
 ## 7. Plan de maintenance
 
