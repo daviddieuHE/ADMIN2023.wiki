@@ -7,8 +7,10 @@ Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours 
 ## 1. Quels sont les biens à protéger?
 
 * Le serveur soa externe
+* Le serveur soa interne
 * Les données DNS
 * Les informations d'authentification
+* Le résolveur de l'entreprise
 
 ## 2. Quelles sont les menaces et les risques associés ?
 
