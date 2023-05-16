@@ -62,3 +62,7 @@ Le DNS reconnaissance est une attaque visant à collecter des informations sur u
 ## 5. Mise en place des contre-mesures
 ## 6. Documentation des risques résiduels
 ## 7. Plan de maintenance
+* Surveillance régulière : Faire des vérifications régulières pour s'assurer que le serveur DNS fonctionne correctement et répond aux requêtes de manière appropriée.
+* Mises à jour et correctifs
+* Gestion des enregistrements DNS : Effectuer régulièrement des audits des enregistrements DNS pour s'assurer de leur exactitude et de leur cohérence.
+* Sauvegarde et récupération : Mettre en place des mécanismes de sauvegarde réguliers pour les données DNS.
