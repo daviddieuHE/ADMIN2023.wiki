@@ -6,10 +6,3 @@
 
 ## Mail
 
-# Guide de maintenance 
-
-## DNS
-
-## Web
-
-## Mail
