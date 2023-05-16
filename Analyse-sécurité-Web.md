@@ -23,6 +23,9 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 **Attaque par ingénierie sociale :** Parfois, les menaces peuvent provenir de l'intérieur de l'entreprise. Un employé mécontent ou négligent peut causer des dommages significatifs.
 
+**Vol de données de l'entreprise ou problème de confidentialité :** Il faut veiller à sécuriser l'échange d'information entre la base de données et les sites afin qu'une personne non autorisée ne puisse pas accéder à ces informations en les capturant.
+
+**Prise de contrôle du VPS par une personne non autorisée :** Ce problème mettrai en péril l'ensemble des configurations mise en place pour l'entreprise. D'un point de vue fonctionnel comme confidentiel, il faut absolument éviter ce soucis.
 
 ## 3. Classifications des menaces en fonction du risque 
 
@@ -34,6 +37,8 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | Vulnérabilité zero-day| fort | Elevé| Mise à jour régulières |
 | Attaque par ingénierie sociale| faible | Elevé| former les employés à être averti de se genre d'attaque |
 | Intrusion physique à une machine de l'entreprise | faible | Elevé | Accès sécurisés par badge d'identification personnel |
+| Vol de données de l'entreprise ou problème de confidentialité | | |
+| Prise de contrôle du VPS par une personne non autorisée | | |
 
 ## 4. Identification des contre-mesures
 
