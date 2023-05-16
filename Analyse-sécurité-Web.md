@@ -45,13 +45,21 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | **Menace** | **Contre-mesure** |
 |------------|-------------------|
 | Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise hors site |
-| Injection SQL| Empêché la saisie sur le site vitrine et filtrer les  |
-| Attaque DDos | Avoir plusieurs serveurs |
-| Vulnérabilité zero-day| Mise à jour régulières |
+| | Éduquer les employés aux menaces éventuels afin d'être vigilant aux pieces jointes ou aux périphériques dont la provenance est inconnue |
+| Injection SQL| valider les entrées avant de les traiter |
+| | limiter les privilèges d'écriture au moins d'utilisateurs possibles |
+| Attaque DDos | Utiliser des services de mitigation DDoS pour filtrer le trafic |
+| | Utiliser un réseau de distribution de contenu, en ayant plusieurs serveurs situés à plusieurs endroits, cela permet d'absorber une attaque DDoS |
+| Vulnérabilité zero-day| Utiliser des logiciels de monitoring de comportement suspect |
+| | Mettre à jour régulièrement les différents systèmes et logiciels afin de profiter des derniers correctifs de sécurités |
 | Attaque par ingénierie sociale| Former les employés à être averti de se genre d'attaque |
+| | Avoir des politiques de gestions d'informations sensibles |
 | Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel |
+| | mettre en place un systeme d'alarme et de vidéosurveillance |
 | Vol de données de l'entreprise ou problème de confidentialité | Connexion https et sécurisation de la db |
+| | Mettre en place des solutions de cryptage des données | 
 | Prise de contrôle du VPS par une personne non autorisée | Utilisation de mot de passe robuste |
+| | authentification à deux facteurs pour se connecter au vps |
 
 ## 5. Mise en place des contre-mesures
 
