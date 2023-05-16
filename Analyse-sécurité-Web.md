@@ -29,20 +29,29 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 3. Classifications des menaces en fonction du risque 
 
-| **Menace** | **Probabilité d'impact** | **Estimation du risque** | **Contre-mesure** |
-|------------|--------------------------|--------------------------|-------------------|
-| Ransomwares | fort | élevé| backup des informations essentiels de fonctionnement de l'entreprise hors site |
-| Injection SQL| fort | Elevé| empêché la saisie sur le site vitrine et filtrer les  |
-| Attaque DDos | moyen (en fonction du service touché) | Elevé| avoir plusieurs serveurs |
-| Vulnérabilité zero-day| fort | Elevé| Mise à jour régulières |
-| Attaque par ingénierie sociale| faible | Elevé| former les employés à être averti de se genre d'attaque |
-| Intrusion physique à une machine de l'entreprise | faible | Elevé | Accès sécurisés par badge d'identification personnel |
-| Vol de données de l'entreprise ou problème de confidentialité | | |
-| Prise de contrôle du VPS par une personne non autorisée | | |
+| **Menace** | **Probabilité d'impact** | **Estimation du risque** | 
+|------------|--------------------------|--------------------------|
+| Ransomwares | Fort | Elevé| 
+| Injection SQL| Fort | Elevé| 
+| Attaque DDos | Moyen (en fonction du service touché) | Elevé| 
+| Vulnérabilité zero-day| Fort | Elevé| 
+| Attaque par ingénierie sociale| Faible | Elevé| 
+| Intrusion physique à une machine de l'entreprise | Faible | Elevé | 
+| Vol de données de l'entreprise ou problème de confidentialité | Moyenne | Elevé |
+| Prise de contrôle du VPS par une personne non autorisée | Faible | Elevé |
 
 ## 4. Identification des contre-mesures
 
-
+| **Menace** | **Contre-mesure** |
+|------------|-------------------|
+| Ransomwares | backup des informations essentiels de fonctionnement de l'entreprise hors site |
+| Injection SQL| empêché la saisie sur le site vitrine et filtrer les  |
+| Attaque DDos | avoir plusieurs serveurs |
+| Vulnérabilité zero-day| Mise à jour régulières |
+| Attaque par ingénierie sociale| former les employés à être averti de se genre d'attaque |
+| Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel |
+| Vol de données de l'entreprise ou problème de confidentialité | connexion https et sécurisation de la db |
+| Prise de contrôle du VPS par une personne non autorisée | utilisation de mot de passe robuste |
 
 ## 5. Mise en place des contre-mesures
 
