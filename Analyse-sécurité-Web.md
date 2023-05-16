@@ -60,7 +60,7 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | Ransomwares |  |
 | Vulnérabilité zero-day|  |
 | Attaque par ingénierie sociale|  |
-| Intrusion physique à une machine de l'entreprise | A|
+| Intrusion physique à une machine de l'entreprise | |
 | Vol de données de l'entreprise ou problème de confidentialité |  |
 | Prise de contrôle du VPS par une personne non autorisée |  |
 
@@ -68,7 +68,7 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 | **Menace** | **Contre-mesure non mise en place** |
 |------------|-------------------------------------|
-| Injection SQL|   |
+| Injection SQL|  |
 | Attaque DDos |  |
 
 ## 7. Plan de maintenance
