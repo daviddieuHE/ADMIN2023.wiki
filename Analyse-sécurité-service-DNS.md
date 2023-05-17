@@ -36,12 +36,14 @@ Le DNS reconnaissance est une attaque visant à collecter des informations sur u
 * Les risques associés incluent la violation de la confidentialité des données, la perte d'intégrité du réseau, les attaques ciblées contre des vulnérabilités connues, ainsi que les dommages à la réputation et les pertes financières découlant d'une exploitation réussie des informations collectées.
 
 ## 3. Classifications des menaces en fonction du risque 
-| Menace de sécurité         |Probabilité d'occurrence | Impact                                                       |
-|----------------------------|--------------------------|--------------------------------------------------------------|
-| Attaques DDoS              | Élevée                   | Élevé |
-| Attaques de détournement de trafic | Moyenne à élevée         | Élevé |
-| Attaques de cache empoisonné | Faible à moyenne         | Moyen |
-| Attaques de reconnaissance DNS | Faible à moyenne         | Moyen à élevé |
+
+| Menace                     | Probabilité d'Impact | Estimation du Risque |
+|----------------------------|----------------------|----------------------|
+| Attaque DDoS               | Élevée               | Élevé                |
+| DNS cache poisoning        | Moyenne à élevée     | Moyen                |
+| DNS hijacking              | Moyenne              | Moyen                |
+| DNS reconnaissance         | Faible               | Faible               |
+
 
 ## 4. Identification des contre-mesures
 ### 4.1. Déni de service distribué (DDoS) : 
@@ -60,7 +62,15 @@ Le DNS reconnaissance est une attaque visant à collecter des informations sur u
 * Réduire la visibilité de l'infrastructure en masquant les informations sensibles, tels que les noms d'hôtes internes, les enregistrements DNS spécifiques ou les relations entre les systèmes, en utilisant des alias, des enregistrements de ressources masqués ou des techniques de cloaking.
 * Utiliser des pare-feux ou des solutions de filtrage DNS pour bloquer les requêtes DNS suspectes ou non autorisées provenant de sources non fiables ou inconnues
 ## 5. Mise en place des contre-mesures
+| Menace                     | Risque         | Contre-mesure                                         | Mise en place |
+|----------------------------|----------------|-------------------------------------------------------|---------------|
+| DDoS                       | Élevé          | Mise en place de systèmes de détection                | Oui           |
+| DNS cache poisoning        | Moyen à élevé  | Utilisation de DNSSEC                                 | Oui           |
+| DNS hijacking              | Moyen          | Surveillance régulière et gestion des privilèges      | Oui           |
+| DNS reconnaissance         | Faible         | Réduction de la visibilité des informations sensibles | Non           |
+
 ## 6. Documentation des risques résiduels
+* DNS reconnaissance
 ## 7. Plan de maintenance
 * Surveillance régulière : Faire des vérifications régulières pour s'assurer que le serveur DNS fonctionne correctement et répond aux requêtes de manière appropriée.
 * Mises à jour et correctifs
