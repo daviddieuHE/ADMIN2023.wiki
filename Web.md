@@ -89,6 +89,6 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 * [2] Php.net. 2022. PHP: Apache 2.x sur les systèmes Unix - Manual. [online] Available at: <https://www.php.net/manual/fr/install.unix.apache2.php> [Accessed 29 March 2023].
 * [3] Ubiq BI. 2022. How To Increase Apache Requests Per Second - Ubiq BI. [online] Available at: <https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification.> [Accessed 29 March 2023].
 * [4] Ubuntu. 2022. Install and Configure Apache | Ubuntu. [online] Available at: <https://ubuntu.com/tutorials/install-and-configure-apache#1-overview> [Accessed 29 March 2023].
-* [5] Fr.wikipedia.org. 2022. NGINX — Wikipédia. [online] Available at: <https://fr.wikipedia.org/wiki/NGINX> [Accessed 29 March 2023].
+* [5] Fr.wikipedia.org. 2022. NGINX — Wikipédia. [online] Available at: <https://fr.wikipedia.org/w/index.php?title=NGINX&oldid=184246779> [Accessed 29 March 2023].
 * [6] Php.net. 2022. PHP: Nginx 1.4.x sur les systèmes Unix - Manual. [online] Available at: <https://www.php.net/manual/fr/install.unix.nginx.php> [Accessed 29 March 2023].
 * [7] Ubuntu. 2022. Install and configure Nginx | Ubuntu. [online] Available at: <https://ubuntu.com/tutorials/install-and-configure-nginx#1-overview> [Accessed 29 March 2023].
