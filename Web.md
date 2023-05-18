@@ -103,3 +103,4 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 * [5] Fr.wikipedia.org. 2022. NGINX — Wikipédia. [online] Available at: <https://fr.wikipedia.org/w/index.php?title=NGINX&oldid=184246779> [Accessed 29 March 2023].
 * [6] Php.net. 2022. PHP: Nginx 1.4.x sur les systèmes Unix - Manual. [online] Available at: <https://www.php.net/manual/fr/install.unix.nginx.php> [Accessed 29 March 2023].
 * [7] Ubuntu. 2022. Install and configure Nginx | Ubuntu. [online] Available at: <https://ubuntu.com/tutorials/install-and-configure-nginx#1-overview> [Accessed 29 March 2023].
+* [8] Conseils sur la sécurité - Serveur HTTP Apache Version 2.4. (s. d.). [online] Available at: <https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html> [Accessed 29 April 2023]
