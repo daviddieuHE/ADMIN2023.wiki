@@ -62,8 +62,8 @@ Les languages relatifs aux sites web et la technologie de la DB étant imposé p
 | **compatible PHP**  | oui, installation en 7 étapes [2]| oui, mais nécessite la manipulation de fichier à la source pour la configuration [6]|
 | **supporte un trafic modéré**  | oui, et peut être optimisé  [3]   | oui|
 | **difficulté de configuration** | peu d'étapes [4]  | peu d'étapes [7]|
-| **sécurité** | bonne, car très complet  | bonne, car très simple |
-| **multi hosting** | oui  | oui   |
+| **sécurité** | très bonne, car très complet donc peut être configurer pour être particulièrement sécurisé [8]  | bonne, car très simple donc peu de chose à protéger |
+| **multi hosting** | oui [9] | oui [5]  |
 
 
 
@@ -104,3 +104,4 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 * [6] Php.net. 2022. PHP: Nginx 1.4.x sur les systèmes Unix - Manual. [online] Available at: <https://www.php.net/manual/fr/install.unix.nginx.php> [Accessed 29 March 2023].
 * [7] Ubuntu. 2022. Install and configure Nginx | Ubuntu. [online] Available at: <https://ubuntu.com/tutorials/install-and-configure-nginx#1-overview> [Accessed 29 March 2023].
 * [8] Conseils sur la sécurité - Serveur HTTP Apache Version 2.4. (s. d.). [online] Available at: <https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html> [Accessed 29 April 2023]
+* [9] Contributeurs aux projets Wikipedia. (2023). Apache HTTP Server. Available at: <fr.wikipedia.org. https://fr.wikipedia.org/w/index.php?title=Apache_HTTP_Server&oldid=201225637> [Accessed 29 April 2023]
