@@ -71,7 +71,10 @@ Les languages relatifs aux sites web et la technologie de la DB étant imposé p
 
 * Apache 2 : Cette technologie étant largement suffisante pour les besoins de cette entreprise en termes de performance et de trafic supporté, notre choix s'est tourné vers elle. 
 La facilité de configuration est aussi un grand plus et la documentation étant conséquente, cela aidera aussi pour le troubleshooting de part les scripts d'analyse déjà existant.
-En configuration de base, [le nombre de requêtes que Apache2 peut supporter](https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification.) est adéquat avec les besoins de notre client à savoir du b2b et donc un faible trafic
+En configuration de base, [le nombre de requêtes que Apache2 peut supporter](https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification.) est adéquat avec les besoins de notre client à savoir du b2b et donc un faible trafic.
+La compatibilité avec PHP est indispensable pour répondre au cahier des charges vis à vis du site b2b.
+Apache étant très populaire, la quantité de patch de sécurité et de vulnérabilités connues augmente le niveau de sécurité. 
+Le multi-hosting est important pour pouvoir héberger nos différents sites internet. 
 
 ## 5. Synthèse de la solution finale et de son architecture
 
