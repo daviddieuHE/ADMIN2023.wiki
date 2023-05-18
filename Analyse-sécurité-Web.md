@@ -73,8 +73,8 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 6. Plan de maintenance
 
-* Mise à jours réguliers 
+* Mise à jours régulières des différents logiciels et versions d'applications utilisées.
 
-* Plan d'urgence 
+* Plan d'urgence permettant de remettre sur pied le bon fonctionnement de l'entreprise après l'arrêt involontaire d'une machine, d'un serveur, des différentes bases de données ainsi que des postes fixes.
 
-* Monitoring de l'activité : vérification des requêtes  
+* Monitoring de l'activité afin de repérer d'éventuels anomalies ou comportement suspects pouvant provenir de malwares ou de personnes malintentionnées. 
