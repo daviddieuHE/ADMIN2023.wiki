@@ -51,7 +51,7 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 | Attaque DDos | Utiliser des services de mitigation DDoS pour filtrer le trafic | Non |
 | | Utiliser un réseau de distribution de contenu, en ayant plusieurs serveurs situés à plusieurs endroits, cela permet d'absorber une attaque DDoS | Non |
 | Vulnérabilité zero-day| Utiliser des logiciels de monitoring de comportement suspect | Non |
-| | Mettre à jour régulièrement les différents systèmes et logiciels afin de profiter des derniers correctifs de sécurités | Non |
+| | Mettre à jour régulièrement les différents systèmes et logiciels afin de profiter des derniers correctifs de sécurités | Oui|
 | Attaque par ingénierie sociale| Former les employés à être averti de se genre d'attaque | Oui |
 | | Avoir des politiques de gestions d'informations sensibles | Oui |
 | Intrusion physique à une machine de l'entreprise | Accès sécurisés par badge d'identification personnel | Oui |
@@ -66,8 +66,10 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 | **Menace** | **Contre-mesure non mise en place** |
 |------------|-------------------------------------|
-| Injection SQL|  |
-| Attaque DDos |  |
+| Attaque DDos | Utiliser des services de mitigation DDoS pour filtrer le trafic |
+| | Utiliser un réseau de distribution de contenu, en ayant plusieurs serveurs situés à plusieurs endroits, cela permet d'absorber une attaque DDoS |
+| Vulnérabilité zero-day| Utiliser des logiciels de monitoring de comportement suspect |
+| Vol de données de l'entreprise ou problème de confidentialité | Mettre en place des solutions de cryptage des données |
 
 ## 6. Plan de maintenance
 
