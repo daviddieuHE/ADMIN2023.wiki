@@ -75,6 +75,8 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 
 ## 5. Synthèse de la solution finale et de son architecture
 
+### Synthèse
+
 **site vitrine** : html & css
 
 **site de vente en ligne et intranet** : php 
@@ -82,6 +84,15 @@ En configuration de base, [le nombre de requêtes que Apache2 peut supporter](ht
 **base de donnée** : MySQL 
 
 **serveur web** : Apache 2
+
+### Implémentation
+
+* Configurer le container Docker pour le we.
+* Installer Apache sur le serveur
+* Configurer le serveur web.
+* Coder les différents sites (vitrines, b2b et intranet) dans le langage adéquat et les mettre sur le serveur.
+* Configurer la base de données et la mettre sur le serveur web.
+
 
 ## 6. Sources
 
