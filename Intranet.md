@@ -51,10 +51,16 @@ A ce niveau du développement, tous les conteneur tournent sur le bridge (à sav
 ![ajoutuser4](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser4.png)
 
 
-### 2.1.2 erreurs fréquentes 
+## 2.2 Base de donnée
 
-## 2.2 Mail
+### 2.2.1 ajouter d'un produit dans la table product 
 
-### 2.2.1 ajouter un user
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/14f9dba4-bf4b-4cc6-8c97-abd0cfb33369)
 
-### 2.2.2 erreurs fréquentes 
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/806326d4-4cc4-4162-8acf-c1d9f64d7e2f)
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ad1ccdd4-87c6-44da-87a0-7d8511bec5f2)
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6b096926-509d-476a-87fa-2776a93e6521)
+
+
