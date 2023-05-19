@@ -18,10 +18,18 @@ Le service mail est également fonctionnel.
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/fb6749d6-e9af-4d20-8639-e37205c645a4)
 
+IP : 
+
+Infos : 
+
+
 ## 1.3 Mail
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/a679d624-9355-4e4a-8d1b-dfcdb91020dd)
 
+IP : 
+
+Infos : 
 
 ## 1.4 Web
 
@@ -29,16 +37,25 @@ Le service mail est également fonctionnel.
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/d16299df-869d-489e-abff-5c5960e6e04b)
 
+IP : 
+
+Infos : 
 
 ## 1.5 Soa
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ddf55a67-69a3-4d67-a8d8-2edbf2632574)
 
+IP : 
+
+Infos : 
 
 ## 1.6 Résolveur
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6efce603-0d5d-499e-849d-7e266743b626)
 
+IP : 
+
+Infos : 
 
 # 2. Guide de maintenance
 
