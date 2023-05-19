@@ -4,8 +4,7 @@
 
 Les différents services et leur containeur docker sont configuré grâce à Docker-compose.  
 
-![structure](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/structurfichiers.PNG)
-
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6f556a42-b9ce-4287-80bc-936e44e4c660)
 ## 1.2 Base de données
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c1d49f1d-33fc-47d0-9de2-d2e8ab606f93)
