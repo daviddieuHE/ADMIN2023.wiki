@@ -12,13 +12,14 @@ Le service mail est également fonctionnel.
  
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6f556a42-b9ce-4287-80bc-936e44e4c660)
+
 ## 1.2 Base de données
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c1d49f1d-33fc-47d0-9de2-d2e8ab606f93)
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/fb6749d6-e9af-4d20-8639-e37205c645a4)
 
-IP : 
+IP : 172.16.0.6
 
 Infos : 
 
@@ -27,7 +28,7 @@ Infos :
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/a679d624-9355-4e4a-8d1b-dfcdb91020dd)
 
-IP : 
+IP : 172.16.0.9
 
 Infos : 
 
@@ -35,17 +36,21 @@ Infos :
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/0698334e-8bad-4dfb-a201-678c61b144a6)
 
+IP : 172.16.0.11
+
+Infos :
+
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/d16299df-869d-489e-abff-5c5960e6e04b)
 
-IP : 
+ IP : 172.16.0.5
 
-Infos : 
+Infos :
 
 ## 1.5 Soa
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ddf55a67-69a3-4d67-a8d8-2edbf2632574)
 
-IP : 
+IP : 172.16.0.8
 
 Infos : 
 
@@ -53,7 +58,7 @@ Infos :
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6efce603-0d5d-499e-849d-7e266743b626)
 
-IP : 
+IP : 172.16.0.7
 
 Infos : 
 
