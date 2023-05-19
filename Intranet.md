@@ -16,6 +16,7 @@ Le service mail est également fonctionnel.
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c1d49f1d-33fc-47d0-9de2-d2e8ab606f93)
 
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/fb6749d6-e9af-4d20-8639-e37205c645a4)
 
 ## 1.3 Mail
 
