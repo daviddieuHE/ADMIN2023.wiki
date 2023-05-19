@@ -38,9 +38,11 @@ A ce niveau du développement, tous les conteneur tournent sur le bridge (à sav
 
 # 2. Guide de maintenance
 
-## 2.1 Mail
+## 2.1 Informations générales 
 
-### 2.1.1 ajouter un user
+## 2.2 mail 
+
+### 2.2.1 ajouter un user
 
 ![ajoutuser1](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser1.png)
 
@@ -51,9 +53,9 @@ A ce niveau du développement, tous les conteneur tournent sur le bridge (à sav
 ![ajoutuser4](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser4.png)
 
 
-## 2.2 Base de donnée
+## 2.3 Base de donnée
 
-### 2.2.1 ajouter d'un produit dans la table product 
+### 2.3.1 ajouter d'un produit dans la table product 
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/14f9dba4-bf4b-4cc6-8c97-abd0cfb33369)
 
@@ -62,5 +64,6 @@ A ce niveau du développement, tous les conteneur tournent sur le bridge (à sav
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ad1ccdd4-87c6-44da-87a0-7d8511bec5f2)
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6b096926-509d-476a-87fa-2776a93e6521)
+
 
 
