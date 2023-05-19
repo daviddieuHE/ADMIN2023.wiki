@@ -46,6 +46,7 @@ sudo apt list --upgradable ==> voir les packets nécessitant des mises à jours
 
 sudo apt-get upgrade mysql-server ==> upgade un packet spécifique, en l'occurrence ici mysql
 
+### 2.2.1 Erreurs fréquentes
 
 ## 2.2 mail 
 
@@ -71,6 +72,8 @@ sudo apt-get upgrade mysql-server ==> upgade un packet spécifique, en l'occurre
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ad1ccdd4-87c6-44da-87a0-7d8511bec5f2)
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6b096926-509d-476a-87fa-2776a93e6521)
+
+## 2.4 DNS
 
 
 
