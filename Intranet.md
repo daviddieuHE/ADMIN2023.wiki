@@ -4,8 +4,9 @@
 
 Les différents services et leur containeur docker sont configuré grâce à Docker-compose. 
 
-A ce niveau du développement, tous les conteneur tournent sur le bridge (à savoir le même réseau).
+A ce niveau du développement, tous les conteneur tournent sur le bridge (à savoir le même réseau) grâce au docker-compose.
 
+Le réseau est fonctionnel, il est en effet possible d ping, dig et il est également possible d'accéder au réseau et au site en interne via l'url www.woodytoys.lab.
  
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6f556a42-b9ce-4287-80bc-936e44e4c660)
