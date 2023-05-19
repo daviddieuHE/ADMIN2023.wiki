@@ -40,6 +40,13 @@ A ce niveau du développement, tous les conteneur tournent sur le bridge (à sav
 
 ## 2.1 Informations générales 
 
+### 2.1.1 Mettre à jour un service spécifique
+
+sudo apt list --upgradable ==> voir les packets nécessitant des mises à jours
+
+sudo apt-get upgrade mysql-server ==> upgade un packet spécifique, en l'occurrence ici mysql
+
+
 ## 2.2 mail 
 
 ### 2.2.1 ajouter un user
