@@ -4,15 +4,34 @@
 
 Les différents services et leur containeur docker sont configuré grâce à Docker-compose.  
 
+![structure](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/structurfichiers.PNG)
+
 ## 1.2 Base de données
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c1d49f1d-33fc-47d0-9de2-d2e8ab606f93)
+
 
 ## 1.3 Mail
 
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/a679d624-9355-4e4a-8d1b-dfcdb91020dd)
+
+
 ## 1.4 Web
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/0698334e-8bad-4dfb-a201-678c61b144a6)
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/d16299df-869d-489e-abff-5c5960e6e04b)
+
 
 ## 1.5 Soa
 
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ddf55a67-69a3-4d67-a8d8-2edbf2632574)
+
+
 ## 1.6 Résolveur
+
+![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6efce603-0d5d-499e-849d-7e266743b626)
+
 
 # 2. Guide de maintenance
 
