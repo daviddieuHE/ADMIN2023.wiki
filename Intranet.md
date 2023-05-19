@@ -2,7 +2,11 @@
 
 ## 1.1 Informations générales
 
-Les différents services et leur containeur docker sont configuré grâce à Docker-compose.  
+Les différents services et leur containeur docker sont configuré grâce à Docker-compose. 
+
+A ce niveau du développement, tous les conteneur tournent sur le bridge (à savoir le même réseau).
+
+ 
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6f556a42-b9ce-4287-80bc-936e44e4c660)
 ## 1.2 Base de données
