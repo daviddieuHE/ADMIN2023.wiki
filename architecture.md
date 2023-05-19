@@ -8,7 +8,7 @@
 
 Ce schéma comprend 12 conteneurs dockers réparti comme ceci : 
 
-**3 conteneurs en DMZ : ** 
+**3 conteneurs en DMZ :** 
           * SOA externe
           * serveur web
           * serveur mail
