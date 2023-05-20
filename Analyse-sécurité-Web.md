@@ -1,5 +1,5 @@
 # Analyse sécurité du web
-Responsable :
+Responsable : David Dieu
 
 Groupe : 2TL1-8
 
