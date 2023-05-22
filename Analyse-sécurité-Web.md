@@ -29,22 +29,22 @@ Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'é
 
 ## 3. Classifications des menaces en fonction du risque 
 
-| **Menace** | **Probabilité d'impact** | **Estimation du risque** | 
-|------------|--------------------------|--------------------------|
-| Ransomwares | Fort | Elevé| 
-| Injection SQL| Fort | Elevé| 
-| Attaque DDos | Moyen (en fonction du service touché) | Elevé| 
-| Vulnérabilité zero-day| Fort | Elevé| 
-| Attaque par ingénierie sociale| Faible | Elevé| 
-| Intrusion physique à une machine de l'entreprise | Faible | Elevé | 
-| Vol de données de l'entreprise ou problème de confidentialité | Moyenne | Elevé |
-| Prise de contrôle du VPS par une personne non autorisée | Faible | Elevé |
+| **Menace** | **Probabilité** | **impact** | **Estimation du risque** | 
+|------------|-----------------|------------|--------------------------|
+| Ransomwares | Fort | Elevé| Elevé |
+| Injection SQL| Fort | Elevé | Elevé |
+| Attaque DDos | Moyen (en fonction du service touché) | Elevé | Moyen |
+| Vulnérabilité zero-day| Fort | Elevé | Elevé |
+| Attaque par ingénierie sociale| Faible | Elevé | Faible |
+| Intrusion physique à une machine de l'entreprise | Faible | Elevé | Faible |
+| Vol de données de l'entreprise ou problème de confidentialité | Moyenne | Elevé | Faible |
+| Prise de contrôle du VPS par une personne non autorisée | Faible | Elevé | Faible |
 
 ## 4. Identification des contre-mesures
 
-| **Menace** | **Contre-mesure** | **Mise en place** |
+| **Menace** | **Contre-mesure** | **Mise en place** | 
 |------------|-------------------|-------------------|
-| Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise hors site | Oui |
+| Ransomwares | Backup des informations essentiels de fonctionnement de l'entreprise, notamment de le base de donnée ,hors site | Oui |
 | | Éduquer les employés aux menaces éventuels afin d'être vigilant aux pieces jointes ou aux périphériques dont la provenance est inconnue | Oui |
 | Injection SQL| valider les entrées avant de les traiter | Oui |
 | | limiter les privilèges d'écriture au moins d'utilisateurs possibles | Oui |
