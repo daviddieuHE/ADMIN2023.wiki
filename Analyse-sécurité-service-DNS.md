@@ -3,7 +3,7 @@ Responsable : CYBERS Thomas
 
 Groupe : 2TL1-8
 
-Statut de l'étape : Pas commencée / **en cours de réalisation** / **en cours d'évaluation** / validée
+Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'évaluation** / validée
 ## 1. Quels sont les biens à protéger?
 
 * Le serveur soa externe
@@ -37,12 +37,12 @@ Le DNS reconnaissance est une attaque visant à collecter des informations sur u
 
 ## 3. Classifications des menaces en fonction du risque 
 
-| Menace                     | Probabilité d'Impact | Estimation du Risque |
-|----------------------------|----------------------|----------------------|
-| Attaque DDoS               | Élevée               | Élevé                |
-| DNS cache poisoning        | Moyenne à élevée     | Moyen                |
-| DNS hijacking              | Moyenne              | Moyen                |
-| DNS reconnaissance         | Faible               | Faible               |
+| Menace                     | Probabilité   | Impact  | Estimation du Risque |
+|----------------------------|---------------|---------|--------------------  |
+| Attaque DDoS               | Élevée        | Élevé   | Élevé                |
+| DNS cache poisoning        | Moyenne       | Élevé   | Moyen à élevé        |
+| DNS hijacking              | Moyenne       | Moyen   | Moyen                |
+| DNS reconnaissance         | Faible        | Faible  | Faible               |
 
 
 ## 4. Identification des contre-mesures
