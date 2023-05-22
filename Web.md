@@ -30,10 +30,10 @@ Il est également mentionné dans le cahier des charges d'être en accord avec d
 
 
 ## 3. Identification des choix architecturaux à poser
+![schéma-reseau](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/4a967500-c3b0-4998-a030-5a5b715866f5)
 
 ### Traduction du choix d'architecture en schéma réseau
 
-![schéma réseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/schema_V2.png)
 
 ## 4. Choix des solutions logicielles
 
