@@ -37,7 +37,7 @@ Le DNS reconnaissance est une attaque visant à collecter des informations sur u
 
 ## 3. Classifications des menaces en fonction du risque 
 
-| Menace                     | Probabilité   | Impact  | Estimation du Risque |
+| Menace                     | Probabilité   | Impact  | Estimation du risque |
 |----------------------------|---------------|---------|--------------------  |
 | Attaque DDoS               | Élevée        | Élevé   | Élevé                |
 | DNS cache poisoning        | Moyenne       | Élevé   | Moyen à élevé        |
