@@ -1,6 +1,6 @@
 # Schéma réseau
 
-![schemareseau](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/schema_V2.png?raw=true)
+![schéma-reseau](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/1cac6310-4bb6-4220-ae89-f2ea60a2715d)
 
 | zone | serveur | IP | Port | Protocole | explication |
 |------|---------|----|------|-----------|-------------|
