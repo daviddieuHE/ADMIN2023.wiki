@@ -2,9 +2,12 @@
 
 ![schéma-reseau](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/1cac6310-4bb6-4220-ae89-f2ea60a2715d)
 
-| zone | serveur | IP | Port | Protocole | explication |
-|------|---------|----|------|-----------|-------------|
-| DMZ|SOA externe|10.3.0.2/24|443|TCP/UDP| relie le nom de domaine de notre groupe au site de woodytoys|
+Pour ce schéma réseau de l'entreprise Woodytoys, nous pouvons observer une structure organisée en différentes zones. Voici une description détaillée de cette configuration : 
+* Firewall :
+* D.M.Z. : 
+* Trusted Zone : 
+* Zone DB : 
+* L'ensemble des différents employés
 
 # Schéma de conteneurisation
 
