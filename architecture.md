@@ -14,10 +14,19 @@ Pour ce schéma réseau de l'entreprise Woodytoys, nous pouvons observer une str
 
 ![sxhema-conteneur](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/061b5557-8e95-49e4-bac2-7cac54299062)
 
+Dans ce schéma de conteneurisation, les conteneurs sont isolés et regroupés dans des réseaux séparés. Cette approche permet d'isoler les différents services, renforçant ainsi la sécurité globale du système.
 
-Ce schéma comprend 12 conteneurs dockers réparti comme ceci : 
+Nous pouvons identifier les différentes zones : 
 
-**3 conteneurs en DMZ :** 
-* SOA externe
-* serveur web
-* serveur mail
+1. **D.M.Z. :**
+ * Un conteneur hébergeant le mail et ses volumes, cela permet de stocker les informations des utilisateurs liées aux e-mails, ainsi que les données spécifiques au service de messagerie.
+ * Un conteneur hébergeant le serveur SOA externe.
+ * Un conteneur hébergeant le serveur web externe.
+2. **Trusted Zone :**
+ * Un conteneur hébergeant le serveur web interne.
+ * Un conteneur hébergeant le serveur SOA interne.
+ * Un conteneur hébergeant le résolveur.
+3. **Zone DB :**
+ * Un conteneur hébergeant la base de données avec ses volumes qui vont stocker les données essentielles aux différents services et utilisateurs.
+4. **Zone Woodytoys :**
+ * Zone qui va regrouper les différents utilisateurs, chacun hébergé sur un conteneur différent.
