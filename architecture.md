@@ -1,6 +1,7 @@
 # Schéma réseau
 
-![schéma-reseau](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/1cac6310-4bb6-4220-ae89-f2ea60a2715d)
+![schéma-reseau](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c9435877-b69a-4a8b-887e-5fd385172768)
+
 
 Pour ce schéma réseau de l'entreprise Woodytoys, nous pouvons observer une structure organisée en différentes zones. Voici une description détaillée de cette configuration : 
 * **Firewall :** Dans le schéma réseau de l'entreprise Woodytoys, deux pare-feux ont été mis en place pour protéger les services internes et la zone Woodytoys de l'extérieur. Le premier pare-feu gère le trafic entrant provenant d'Internet, tandis que le second s'occupe de la partie locale de l'entreprise. Cette configuration permet d'éviter de faire passer les requêtes internes par le pare-feu exposé à Internet, renforçant ainsi la sécurité du réseau.
@@ -11,7 +12,8 @@ Pour ce schéma réseau de l'entreprise Woodytoys, nous pouvons observer une str
 
 # Schéma de conteneurisation
 
-![schema conteneur](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/schema_c_V1.png?raw=true)
+![sxhema-conteneur](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/061b5557-8e95-49e4-bac2-7cac54299062)
+
 
 Ce schéma comprend 12 conteneurs dockers réparti comme ceci : 
 
