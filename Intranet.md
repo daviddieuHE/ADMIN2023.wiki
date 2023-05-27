@@ -28,6 +28,9 @@ Infos :
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/a679d624-9355-4e4a-8d1b-dfcdb91020dd)
 
+<img width="946" alt="Capture d’écran 2023-05-27 à 14 22 29" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/c223f221-de28-4f6d-990d-dc417cb407c7">
+
+
 IP : 172.16.0.9
 
 Infos : 
