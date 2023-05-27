@@ -37,21 +37,46 @@ Infos :
 
 ## 1.4 Web
 
+### Vitrine
+
+Docker-compose : 
+
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/0698334e-8bad-4dfb-a201-678c61b144a6)
+
+
+Configuration : 
+
+<img width="693" alt="Capture d’écran 2023-05-27 à 14 24 18" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/bf53dafc-5a44-4d19-b233-421ddf16b743">
 
 IP : 172.16.0.11
 
 Infos :
 
-![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/d16299df-869d-489e-abff-5c5960e6e04b)
+### B2B
 
- IP : 172.16.0.5
+Docker-compose :
+
+<img width="238" alt="Capture d’écran 2023-05-27 à 14 28 10" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/745bcc25-7b37-4dc3-a185-adb742506851">
+
+
+Configuration : 
+
+<img width="693" alt="Capture d’écran 2023-05-27 à 14 24 18" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/dd599374-1e55-45e3-bddf-d3fc96523541">
+
+IP : 172.16.0.5
 
 Infos :
 
 ## 1.5 Soa
 
+Docker-compose : 
+
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/ddf55a67-69a3-4d67-a8d8-2edbf2632574)
+
+Configuration : 
+
+<img width="507" alt="Capture d’écran 2023-05-27 à 14 43 59" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/f9aa9312-9bee-4b57-bed9-a4967bf6bbed">
+
 
 IP : 172.16.0.8
 
@@ -59,7 +84,14 @@ Infos :
 
 ## 1.6 Résolveur
 
+Docker-compose : 
+
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6efce603-0d5d-499e-849d-7e266743b626)
+
+Configuration : 
+
+<img width="246" alt="Capture d’écran 2023-05-27 à 14 45 15" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/066c401e-2cc6-4c9f-8f43-59e3d18251ea">
+
 
 IP : 172.16.0.7
 
