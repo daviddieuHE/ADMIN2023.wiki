@@ -24,7 +24,7 @@ IP : 172.16.0.6
 Commentaire : On a une DB MySql qui est composée d'un tableau avec 4 produits. On peut l'afficher et la modifier grâce à des requêtes php.
 
 
-## 1.3 Mail
+## 1.3 Mail interne
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/a679d624-9355-4e4a-8d1b-dfcdb91020dd)
 
@@ -33,7 +33,7 @@ Commentaire : On a une DB MySql qui est composée d'un tableau avec 4 produits. 
 
 IP : 172.16.0.9
 
-Commentaire : 
+Commentaire : Le serveur Mail fonctionne avec Dovecot et Postfix. L'utilisation de Mutt est opérationnelle, comme l'envoi et la réception d'e-mails.
 
 ## 1.4 Web
 
@@ -44,13 +44,13 @@ Docker-compose :
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/0698334e-8bad-4dfb-a201-678c61b144a6)
 
 
-Configuration : 
+Configuration :
 
 <img width="693" alt="Capture d’écran 2023-05-27 à 14 24 18" src="https://github.com/daviddieuHE/ADMIN2023/assets/92298816/bf53dafc-5a44-4d19-b233-421ddf16b743">
 
 IP : 172.16.0.11
 
-Commentaire :
+Commentaire : Création d'une image Docker basée sur PHP 7.4 avec Apache, installation des dépendances nécessaires, activation des modules requis et copie des fichiers dans le répertoire HTML du serveur web.
 
 ### B2B
 
@@ -65,7 +65,7 @@ Configuration :
 
 IP : 172.16.0.5
 
-Commentaire :
+Commentaire : Idem que la configuration du site vitrine.
 
 ## 1.5 Soa
 
@@ -80,7 +80,7 @@ Configuration :
 
 IP : 172.16.0.8
 
-Commentaire : 
+Commentaire : Configuration du SOA. On expose les ports 53 TCP et UDP pour la communication DNS.
 
 ## 1.6 Résolveur
 
@@ -95,7 +95,7 @@ Configuration :
 
 IP : 172.16.0.7
 
-Commentaire : 
+Commentaire : Création d'une image Ubuntu, installation de Bind9, copie du fichier de configuration named.conf et exposition des ports 53 TCP et UDP. Ensuite, on exécute le service named en mode démon.
 
 # 2. Guide de maintenance
 
