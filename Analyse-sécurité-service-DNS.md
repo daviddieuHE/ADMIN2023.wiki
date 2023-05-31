@@ -3,6 +3,8 @@ Responsable : CYBERS Thomas
 
 Groupe : 2TL1-8
 
+Vidéo : https://youtu.be/iyMcDugJMJk
+
 Statut de l'étape : Pas commencée / en cours de réalisation / **en cours d'évaluation** / validée
 ## 1. Quels sont les biens à protéger?
 
