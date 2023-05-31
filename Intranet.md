@@ -21,7 +21,7 @@ Le service mail est également fonctionnel.
 
 IP : 172.16.0.6
 
-Infos : 
+Commentaire : On a une DB MySql qui est composée d'un tableau avec 4 produits. On peut l'afficher et la modifier grâce à des requêtes php.
 
 
 ## 1.3 Mail
@@ -33,7 +33,7 @@ Infos :
 
 IP : 172.16.0.9
 
-Infos : 
+Commentaire : 
 
 ## 1.4 Web
 
@@ -50,7 +50,7 @@ Configuration :
 
 IP : 172.16.0.11
 
-Infos :
+Commentaire :
 
 ### B2B
 
@@ -65,7 +65,7 @@ Configuration :
 
 IP : 172.16.0.5
 
-Infos :
+Commentaire :
 
 ## 1.5 Soa
 
@@ -80,7 +80,7 @@ Configuration :
 
 IP : 172.16.0.8
 
-Infos : 
+Commentaire : 
 
 ## 1.6 Résolveur
 
@@ -95,7 +95,7 @@ Configuration :
 
 IP : 172.16.0.7
 
-Infos : 
+Commentaire : 
 
 # 2. Guide de maintenance
 
