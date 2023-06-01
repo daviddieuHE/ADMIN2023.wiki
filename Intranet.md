@@ -21,7 +21,7 @@ Le service mail est également fonctionnel.
 
 IP : 172.16.0.6
 
-Commentaire : On a une DB MySql qui est composée d'un tableau avec 4 produits. On peut l'afficher et la modifier grâce à des requêtes php.
+Commentaire : On a une DB qui est composée d'un tableau avec 4 produits. On peut l'afficher et la modifier grâce à des requêtes php comme `CREATE TABLE` ou `INSERT INTO`.
 
 
 ## 1.3 Mail interne
@@ -127,7 +127,7 @@ sudo apt upgrade postfix dovecot ==> pour mettre à jours postfix et dovcot
 
 ### 2.2.3 Problèmes fréquents
 * Il peut se produire un problème d'accès a certains ports. On le résout en indiquant la ligne suivante dans le dockerfile :
-EXPOSE 25 143 587 993
+`EXPOSE 25 143 587 993`
 * Problème de configuration: il faut vérifier l'orthographe et la syntaxe du code.
 
 ### 2.2.4 Troubleshooting
@@ -141,7 +141,7 @@ EXPOSE 25 143 587 993
 
 ## 2.3 Base de donnée
 
-### 2.3.1 Ajouter d'un produit dans la table product 
+### 2.3.1 Ajouter un produit dans la table product 
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/14f9dba4-bf4b-4cc6-8c97-abd0cfb33369)
 
@@ -151,7 +151,56 @@ EXPOSE 25 143 587 993
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/6b096926-509d-476a-87fa-2776a93e6521)
 
+### 2.3.2 Problèmes fréquents
+
+* Erreur de syntaxe ou d'orthographe, comme pour les noms d'utilisateurs ou les mots de passe.
+
+### 2.2.3 Troubleshooting
+* Consulter les fichiers log : /var/log/mysql.log
+
 ## 2.4 DNS
+### 2.2.1 Modifications
 
+Documentation structurée sur l'ajout, la maintenance et la suppression d'une entrée DNS :
 
+1. Ajout d'une entrée DNS :
+   - Accéder au fichier de configuration DNS (ex. named.conf).
+   - Identifier la zone DNS dans laquelle l'entrée doit être ajoutée.
+   - Ajouter l'entrée avec la syntaxe appropriée (ex. `nom-de-domaine. IN A adresse-IP`).
+   - Spécifier le nom, le type et la valeur de l'entrée.
+   - Redémarrer le service DNS pour appliquer les modifications.
 
+2. Maintenance d'une entrée DNS :
+   - Accéder au fichier de configuration DNS.
+   - Localiser l'entrée DNS à modifier.
+   - Modifier les informations nécessaires (nom, valeur, type, etc.) conformément aux besoins.
+   - Redémarrer le service DNS pour prendre en compte les modifications.
+
+3. Suppression d'une entrée DNS :
+   - Accéder au fichier de configuration DNS.
+   - Trouver l'entrée DNS à supprimer.
+   - Commenter ou supprimer l'entrée en utilisant le symbole approprié.
+   - Redémarrer le service DNS pour appliquer les changements.
+
+### 2.4.2 Mise à jour
+* `sudo apt-get update`
+La première étape consiste à rechercher les packages pouvant être mis à jour. 
+* `sudo apt-get install --only-upgrade bind9`
+Ensuite, nous procéderons à la mise à jour spécifique de bind9. 
+* `sudo service bind9 restart`
+Pour que la mise à jour prenne effet, il sera nécessaire de redémarrer le service.
+
+### 2.4.3 Problèmes fréquents
+
+* Erreur de syntaxe comme un oublie de point à la fin du nom de domaine. Pour corriger ce type d'erreur il faut : 
+1. Consulter les logs
+2. S'assurer que les noms de domaine complets se terminent par un point.
+3. Utiliser les outils `named-checkconf` et `named-checkzone` pour vérifier la syntaxe du fichier de configuration.
+
+### 2.2.4 Troubleshooting
+D'abord il faut consulter les logs de Bind.
+Ensuite on peut utiliser différents outils comme : 
+* dig : Utilise le protocole DNS pour effectuer des requêtes et obtenir des informations spécifiques sur les enregistrements DNS.
+* nslookup : Permet de faire des requêtes DNS pour obtenir des informations sur les enregistrements DNS d'un domaine spécifique.
+* named-checkconf : Vérifie la syntaxe et la validité des fichiers de configuration de Bind (named.conf) pour détecter les éventuelles erreurs.
+* named-checkzone : Vérifie la syntaxe et la validité d'une zone DNS spécifique en vérifiant les fichiers de zone pour détecter les erreurs éventuelles.
