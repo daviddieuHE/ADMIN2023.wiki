@@ -99,18 +99,16 @@ Commentaire : Création d'une image Ubuntu, installation de Bind9, copie du fich
 
 # 2. Guide de maintenance
 
-## 2.1 Informations générales 
-
-### 2.1.1 Mettre à jour un service spécifique
+## 2.1 Mettre à jour un service spécifique
 
 sudo apt list --upgradable ==> voir les packets nécessitant des mises à jours
 
 sudo apt-get upgrade mysql-server ==> upgade un packet spécifique, en l'occurrence ici mysql
 
 
-## 2.2 mail 
+## 2.2 Mail 
 
-### 2.2.1 ajouter un user
+### 2.2.1 Ajouter un user
 
 On peut ajouter un user en entrant dans notre conteneur mail puis en exécutant les commandes ci-dessous.
 
@@ -124,10 +122,26 @@ Une fois fait, on peut aller dans notre conteneur user, où il faut exécuter un
 
 ![ajoutuser4](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser4.png)
 
+### 2.2.2 Mise à jour
+sudo apt upgrade postfix dovecot ==> pour mettre à jours postfix et dovcot
+
+### 2.2.3 Problèmes fréquents
+* Il peut se produire un problème d'accès a certains ports. On le résout en indiquant la ligne suivante dans le dockerfile :
+EXPOSE 25 143 587 993
+* Problème de configuration: il faut vérifier l'orthographe et la syntaxe du code.
+
+### 2.2.4 Troubleshooting
+* Examiner les journaux : vérifier les fichiers journaux dans /var/log/ pour obtenir des informations sur les erreurs et les problèmes potentiels.
+
+* Vérifier la configuration : s'assurer que les fichiers de configuration dans /etc/postfix/ et /etc/dovecot/ sont correctement configurés.
+
+* Vérifier les ports : s'assurer que les ports nécessaires pour la messagerie sont ouverts.
+
+* Tester l'envoi et la réception des e-mails : envoyer des e-mails à partir du serveur et vérifier si les messages sont correctement envoyés et reçus.
 
 ## 2.3 Base de donnée
 
-### 2.3.1 ajouter d'un produit dans la table product 
+### 2.3.1 Ajouter d'un produit dans la table product 
 
 ![image](https://github.com/daviddieuHE/ADMIN2023/assets/92298816/14f9dba4-bf4b-4cc6-8c97-abd0cfb33369)
 
