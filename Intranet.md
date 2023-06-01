@@ -114,7 +114,7 @@ On peut ajouter un user en entrant dans notre conteneur mail puis en exécutant 
 
 ![ajoutuser1](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser1.png)
 
-Une fois fait, on peut aller dans notre conteneur user, où il faut exécuter un "adduser [nom de l'utilisateur]" et entrer les mêmes infos que précédemment. 
+Une fois fait, on peut aller dans notre conteneur user, où il faut exécuter un "adduser [nom de l'utilisateur]" et entrer les mêmes informations que précédemment. 
 
 ![ajoutuser2](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser2.png)
 
