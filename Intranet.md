@@ -107,13 +107,16 @@ sudo apt list --upgradable ==> voir les packets nécessitant des mises à jours
 
 sudo apt-get upgrade mysql-server ==> upgade un packet spécifique, en l'occurrence ici mysql
 
-### 2.2.1 Erreurs fréquentes
 
 ## 2.2 mail 
 
 ### 2.2.1 ajouter un user
 
+On peut ajouter un user en entrant dans notre conteneur mail puis en exécutant les commandes ci-dessous.
+
 ![ajoutuser1](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser1.png)
+
+Une fois fait, on peut aller dans notre conteneur user, où il faut exécuter un "adduser [nom de l'utilisateur]" et entrer les mêmes infos que précédemment. 
 
 ![ajoutuser2](https://github.com/daviddieuHE/ADMIN2023/blob/main/Images/mailajoutuser2.png)
 
