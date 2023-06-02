@@ -1,7 +1,7 @@
 # 1. Configuration du réseau interne 
 
 ## 1.1 Informations générales
-Vidéo : 
+Vidéo : https://youtu.be/6DP_6IO1TKc
 
 Les différents services et leur containeur docker sont configuré grâce à Docker-compose. 
 
