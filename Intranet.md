@@ -205,3 +205,9 @@ Ensuite on peut utiliser différents outils comme :
 * nslookup : Permet de faire des requêtes DNS pour obtenir des informations sur les enregistrements DNS d'un domaine spécifique.
 * named-checkconf : Vérifie la syntaxe et la validité des fichiers de configuration de Bind (named.conf) pour détecter les éventuelles erreurs.
 * named-checkzone : Vérifie la syntaxe et la validité d'une zone DNS spécifique en vérifiant les fichiers de zone pour détecter les erreurs éventuelles.
+
+## 2.5 Web
+### 2.5.1 Ajout d'un site
+### 2.5.2 Mise à jour
+### 2.5.3 Problèmes fréquents
+### 2.5.4 Troubleshooting
