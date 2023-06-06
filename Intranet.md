@@ -130,6 +130,12 @@ sudo apt upgrade postfix dovecot ==> pour mettre à jours postfix et dovcot
 * Il peut se produire un problème d'accès a certains ports. On le résout en indiquant la ligne suivante dans le dockerfile :
 `EXPOSE 25 143 587 993`
 * Problème de configuration: il faut vérifier l'orthographe et la syntaxe du code.
+* Erreur d'authentification : lors de problèmes d'authentification au serveur de messagerie, il est possible Dovecot soit mal configuré. Pour résoudre cela, il est conseillé de :
+
+1. Examiner les logs pour détecter toute erreur liée à l'authentification.
+2. S'assurer que les fichiers de configuration de Dovecot dans /etc/dovecot/ sont correctement configurés pour l'authentification.
+3. Vérifier les paramètres d'authentification dans le client de messagerie.
+4. Redémarrer Dovecot après avoir apporté les modifications nécessaires.
 
 ### 2.2.4 Troubleshooting
 * Examiner les journaux : vérifier les fichiers journaux dans /var/log/ pour obtenir des informations sur les erreurs et les problèmes potentiels.
@@ -139,6 +145,8 @@ sudo apt upgrade postfix dovecot ==> pour mettre à jours postfix et dovcot
 * Vérifier les ports : s'assurer que les ports nécessaires pour la messagerie sont ouverts.
 
 * Tester l'envoi et la réception des e-mails : envoyer des e-mails à partir du serveur et vérifier si les messages sont correctement envoyés et reçus.
+
+* Tester la connectivité : Il est recommandé d'utiliser des outils comme ping, traceroute ou telnet pour vérifier la connectivité entre le serveur de messagerie et l'Internet.
 
 ## 2.3 Base de donnée
 
