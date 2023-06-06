@@ -169,8 +169,6 @@ sudo apt upgrade postfix dovecot ==> pour mettre à jours postfix et dovcot
 ## 2.4 DNS
 ### 2.2.1 Modifications
 
-Documentation structurée sur l'ajout, la maintenance et la suppression d'une entrée DNS :
-
 1. Ajout d'une entrée DNS :
    - Accéder au fichier de configuration DNS (ex. named.conf).
    - Identifier la zone DNS dans laquelle l'entrée doit être ajoutée.
@@ -230,8 +228,28 @@ Ensuite on peut utiliser différents outils comme :
 * named-checkzone : Vérifie la syntaxe et la validité d'une zone DNS spécifique en vérifiant les fichiers de zone pour détecter les erreurs éventuelles.
 
 ## 2.5 Web
-### 2.5.1 Ajout d'un site
+### 2.5.1 Modifications
+
+1. Ajout :
+ - Pour ajouter une nouvelle page web, il suffit de modifier le contenu du fichier index.html ou index.php existant. Les modifications seront immédiatement visibles s'il n'y a pas d'erreurs.
+ - Pour ajouter un nouveau site web, il faut créer un fichier de configuration dans /etc/apache2/sites-available ou /etc/nginx/sites-available, puis l'activer avec les commandes a2ensite ou ln -s.
+
+2. Modification : 
+ - Pour modifier une page web existante, il faut modifier le contenu du fichier index.html ou index.php correspondant. Les changements seront immédiatement appliqués.
+ - Pour modifier un site web, il faut modifier le fichier de configuration associé dans /etc/apache2/sites-available ou /etc/nginx/sites-available, puis recharger ou redémarrer le serveur web.
+
+3. Suppression :
+ - Pour supprimer une page web, il suffit de supprimer simplement le fichier index.html ou index.php correspondant.
+ - Pour supprimer un site web, il faut le désactiver avec les commandes a2dissite ou en supprimant le lien symbolique dans /etc/nginx/sites-enabled, puis supprimer le fichier de configuration correspondant.
 ### 2.5.2 Mise à jour
+
+* `sudo apt-get update`
+La première étape consiste à rechercher les packages pouvant être mis à jour. 
+* `sudo apt-get install --only-upgrade apache2` ou `sudo apt-get install --only-upgrade nginx`
+Ensuite, nous procéderons à la mise à jour spécifique de apache2 u nginx suivant le serveur web utilisé. 
+* `sudo service apache2 restart` ou `sudo service nginx restart`
+Pour que la mise à jour prenne effet, il sera nécessaire de redémarrer le service.
+
 ### 2.5.3 Problèmes fréquents
 * Problème d'accès entre conteneurs : Il peut y avoir des problèmes de communication entre les deux conteneurs Docker. Pour résoudre ce problème, il est recommandé de :
 1. Vérifier les logs Docker pour détecter toute erreur de communication.
