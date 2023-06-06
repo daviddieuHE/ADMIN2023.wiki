@@ -244,3 +244,9 @@ Ensuite on peut utiliser différents outils comme :
 3. Redémarrer le serveur web ou le conteneur si nécessaire.
 
 ### 2.5.4 Troubleshooting
+
+* Examiner les logs : Il est essentiel de consulter les fichiers journaux dans chaque conteneur pour obtenir des informations sur les erreurs et les problèmes potentiels.
+* Vérifier la configuration : S'assurer que les fichiers de configuration du serveur web et tout autre service dans les conteneurs sont correctement configurés.
+* Tester la connectivité : Il est possible d'utiliser des outils comme curl ou wget pour tester la connectivité entre les deux sites web internes.
+* Vérifier les ports : S'assurer que les ports nécessaires pour le fonctionnement des sites web sont ouverts et accessibles.
+* Vérifier les ressources du conteneur : Utiliser des commandes comme docker stats pour vérifier l'utilisation des ressources par chaque conteneur. Une utilisation excessive des ressources peut entraîner des problèmes de performance.
