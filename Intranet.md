@@ -198,6 +198,22 @@ Pour que la mise à jour prenne effet, il sera nécessaire de redémarrer le ser
 2. S'assurer que les noms de domaine complets se terminent par un point.
 3. Utiliser les outils `named-checkconf` et `named-checkzone` pour vérifier la syntaxe du fichier de configuration.
 
+* Mauvaise résolution de nom : le DNS ne parvienne pas à résoudre un nom. Ceci peut être dû à plusieurs raisons, parmi lesquelles l'absence d'une entrée correspondante dans la zone DNS ou une configuration incorrecte. Pour corriger ce type d'erreur il faut : 
+1. Vérifier les logs pour toute erreur relative à la résolution de nom.
+2. Utiliser des outils comme dig ou nslookup pour tester la résolution de noms.
+3. Vérifier les entrées DNS dans le fichier de configuration pour s'assurer qu'elles sont correctement configurées.
+4. S'assurer que l'entrée DNS correspondante existe dans la zone DNS correcte.
+5. Redémarrer le service DNS après avoir effectué les modifications nécessaires.
+
+* Lenteur dans la résolution DNS :la résolution DNS peut être plus lente que prévu, ce qui peut affecter la performance du réseau. 
+1. Vérifier les logs pour détecter toute erreur qui pourrait affecter la performance du DNS.
+2. Utiliser des outils comme dig avec l'option +trace pour suivre le processus de résolution DNS et identifier les éventuels goulets d'étranglement.
+3. Vérifier la configuration du serveur DNS pour s'assurer qu'il est correctement configuré pour gérer la charge.
+4. S'assurer que le réseau fonctionne correctement et qu'il n'y a pas de problèmes pouvant affecter la performance du DNS.
+5. Mettre à jour le serveur DNS à la dernière version pour bénéficier des dernières optimisations de performance.
+6. Redémarrer le service DNS après avoir effectué les modifications nécessaires.
+
+
 ### 2.2.4 Troubleshooting
 D'abord il faut consulter les logs de Bind.
 Ensuite on peut utiliser différents outils comme : 
